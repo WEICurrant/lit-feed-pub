@@ -1,22 +1,22 @@
 {
- "date": "2026-11-23",
- "generated_at": "2026-11-23T03:09:51-06:00",
+ "date": "2026-11-24",
+ "generated_at": "2026-11-24T04:59:14-06:00",
  "bootstrap": false,
  "feeds": [
   {
    "feed": "ACS Applied Materials & Interfaces",
    "url": "https://pubs.acs.org/rss/aamick/asap.xml",
    "http": 200,
-   "items_in_feed": 19,
-   "new": 0,
+   "items_in_feed": 28,
+   "new": 21,
    "status": "ok"
   },
   {
    "feed": "Macromocules",
    "url": "https://pubs.acs.org/rss/mamobx/asap.xml",
    "http": 200,
-   "items_in_feed": 3,
-   "new": 0,
+   "items_in_feed": 7,
+   "new": 6,
    "status": "ok"
   },
   {
@@ -24,7 +24,7 @@
    "url": "https://pubs.acs.org/rss/amlccd/asap.xml",
    "http": 200,
    "items_in_feed": 2,
-   "new": 0,
+   "new": 1,
    "status": "ok"
   },
   {
@@ -32,7 +32,7 @@
    "url": "https://advanced.onlinelibrary.wiley.com/feed/15214095/most-recent",
    "http": 200,
    "items_in_feed": 468,
-   "new": 0,
+   "new": 39,
    "status": "ok"
   },
   {
@@ -40,7 +40,7 @@
    "url": "https://advanced.onlinelibrary.wiley.com/feed/16163028/most-recent",
    "http": 200,
    "items_in_feed": 539,
-   "new": 0,
+   "new": 51,
    "status": "ok"
   },
   {
@@ -72,15 +72,15 @@
    "url": "http://feeds.rsc.org/rss/mh",
    "http": 200,
    "items_in_feed": 4,
-   "new": 0,
+   "new": 1,
    "status": "ok"
   },
   {
    "feed": "JACS",
    "url": "https://pubs.acs.org/rss/jacsat/asap.xml",
    "http": 200,
-   "items_in_feed": 11,
-   "new": 0,
+   "items_in_feed": 18,
+   "new": 17,
    "status": "ok"
   },
   {
@@ -88,7 +88,7 @@
    "url": "https://onlinelibrary.wiley.com/feed/15213773/most-recent",
    "http": 200,
    "items_in_feed": 203,
-   "new": 26,
+   "new": 31,
    "status": "ok"
   },
   {
@@ -111,8 +111,8 @@
    "feed": "PNAS-Engineering",
    "url": "https://www.pnas.org/action/showFeed?type=searchTopic&taxonomyCode=topic&tagCode=eng",
    "http": 200,
-   "items_in_feed": 20,
-   "new": 0,
+   "items_in_feed": 22,
+   "new": 2,
    "status": "ok"
   },
   {
@@ -120,7 +120,7 @@
    "url": "https://onlinelibrary.wiley.com/feed/16136829/most-recent",
    "http": 200,
    "items_in_feed": 491,
-   "new": 0,
+   "new": 24,
    "status": "ok"
   },
   {
@@ -128,7 +128,7 @@
    "url": "https://www.nature.com/nature.rss",
    "http": 200,
    "items_in_feed": 75,
-   "new": 0,
+   "new": 17,
    "status": "ok"
   },
   {
@@ -136,7 +136,7 @@
    "url": "https://www.nature.com/ncomms.rss",
    "http": 200,
    "items_in_feed": 8,
-   "new": 5,
+   "new": 8,
    "status": "ok"
   },
   {
@@ -160,7 +160,7 @@
    "url": "https://www.nature.com/natrevmats.rss",
    "http": 200,
    "items_in_feed": 8,
-   "new": 0,
+   "new": 1,
    "status": "ok"
   },
   {
@@ -191,8 +191,8 @@
    "feed": "Progress in Materials Science",
    "url": "https://rss.sciencedirect.com/publication/science/00796425",
    "http": 200,
-   "items_in_feed": 30,
-   "new": 1,
+   "items_in_feed": 32,
+   "new": 2,
    "status": "ok"
   },
   {
@@ -207,8 +207,8 @@
    "feed": "Chemical Reviews",
    "url": "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=chreay",
    "http": 403,
-   "items_in_feed": 5,
-   "new": 1,
+   "items_in_feed": 3,
+   "new": 2,
    "status": "crossref-fallback",
    "note": "HTTP 403 → Crossref by ISSN"
   },
@@ -216,8 +216,8 @@
    "feed": "Chemical Society Reviews",
    "url": "http://feeds.rsc.org/rss/cs",
    "http": 200,
-   "items_in_feed": 6,
-   "new": 0,
+   "items_in_feed": 5,
+   "new": 1,
    "status": "ok"
   },
   {
@@ -230,10 +230,10 @@
   }
  ],
  "abstract_sources": {
-  "rss": 0,
-  "crossref": 30,
+  "rss": 46,
+  "crossref": 148,
   "openalex": 0,
-  "rss-short": 3,
+  "rss-short": 30,
   "none": 0
  }
 }
