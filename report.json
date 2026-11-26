@@ -1,14 +1,14 @@
 {
- "date": "2026-11-25",
- "generated_at": "2026-11-25T03:53:02-06:00",
+ "date": "2026-11-26",
+ "generated_at": "2026-11-26T03:35:16-06:00",
  "bootstrap": false,
  "feeds": [
   {
    "feed": "ACS Applied Materials & Interfaces",
    "url": "https://pubs.acs.org/rss/aamick/asap.xml",
    "http": 200,
-   "items_in_feed": 39,
-   "new": 34,
+   "items_in_feed": 21,
+   "new": 12,
    "status": "ok"
   },
   {
@@ -16,7 +16,7 @@
    "url": "https://pubs.acs.org/rss/mamobx/asap.xml",
    "http": 200,
    "items_in_feed": 7,
-   "new": 0,
+   "new": 6,
    "status": "ok"
   },
   {
@@ -31,8 +31,8 @@
    "feed": "Advanced Materials",
    "url": "https://advanced.onlinelibrary.wiley.com/feed/15214095/most-recent",
    "http": 200,
-   "items_in_feed": 468,
-   "new": 7,
+   "items_in_feed": 549,
+   "new": 88,
    "status": "ok"
   },
   {
@@ -40,7 +40,7 @@
    "url": "https://advanced.onlinelibrary.wiley.com/feed/16163028/most-recent",
    "http": 200,
    "items_in_feed": 539,
-   "new": 0,
+   "new": 39,
    "status": "ok"
   },
   {
@@ -56,7 +56,7 @@
    "url": "https://rss.sciencedirect.com/publication/science/13697021",
    "http": 200,
    "items_in_feed": 39,
-   "new": 1,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -72,15 +72,15 @@
    "url": "http://feeds.rsc.org/rss/mh",
    "http": 200,
    "items_in_feed": 2,
-   "new": 1,
+   "new": 0,
    "status": "ok"
   },
   {
    "feed": "JACS",
    "url": "https://pubs.acs.org/rss/jacsat/asap.xml",
    "http": 200,
-   "items_in_feed": 15,
-   "new": 14,
+   "items_in_feed": 17,
+   "new": 16,
    "status": "ok"
   },
   {
@@ -88,15 +88,15 @@
    "url": "https://onlinelibrary.wiley.com/feed/15213773/most-recent",
    "http": 200,
    "items_in_feed": 166,
-   "new": 132,
+   "new": 0,
    "status": "ok"
   },
   {
    "feed": "PNAS-Chemistry",
    "url": "https://www.pnas.org/action/showFeed?type=searchTopic&taxonomyCode=topic&tagCode=chem",
    "http": 200,
-   "items_in_feed": 22,
-   "new": 0,
+   "items_in_feed": 25,
+   "new": 3,
    "status": "ok"
   },
   {
@@ -104,7 +104,7 @@
    "url": "https://www.pnas.org/action/showFeed?type=searchTopic&taxonomyCode=topic&tagCode=app-phys",
    "http": 200,
    "items_in_feed": 21,
-   "new": 1,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -112,7 +112,7 @@
    "url": "https://www.pnas.org/action/showFeed?type=searchTopic&taxonomyCode=topic&tagCode=eng",
    "http": 200,
    "items_in_feed": 23,
-   "new": 1,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -120,7 +120,7 @@
    "url": "https://onlinelibrary.wiley.com/feed/16136829/most-recent",
    "http": 200,
    "items_in_feed": 491,
-   "new": 8,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -128,7 +128,7 @@
    "url": "https://www.nature.com/nature.rss",
    "http": 200,
    "items_in_feed": 75,
-   "new": 16,
+   "new": 50,
    "status": "ok"
   },
   {
@@ -136,7 +136,7 @@
    "url": "https://www.nature.com/ncomms.rss",
    "http": 200,
    "items_in_feed": 8,
-   "new": 8,
+   "new": 7,
    "status": "ok"
   },
   {
@@ -144,7 +144,7 @@
    "url": "https://www.nature.com/nmat.rss",
    "http": 200,
    "items_in_feed": 8,
-   "new": 3,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -167,8 +167,8 @@
    "feed": "Science Advances",
    "url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
    "http": 200,
-   "items_in_feed": 88,
-   "new": 0,
+   "items_in_feed": 44,
+   "new": 44,
    "status": "ok"
   },
   {
@@ -207,8 +207,8 @@
    "feed": "Chemical Reviews",
    "url": "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=chreay",
    "http": 403,
-   "items_in_feed": 3,
-   "new": 0,
+   "items_in_feed": 7,
+   "new": 3,
    "status": "crossref-fallback",
    "note": "HTTP 403 → Crossref by ISSN"
   },
@@ -216,8 +216,8 @@
    "feed": "Chemical Society Reviews",
    "url": "http://feeds.rsc.org/rss/cs",
    "http": 200,
-   "items_in_feed": 3,
-   "new": 2,
+   "items_in_feed": 6,
+   "new": 4,
    "status": "ok"
   },
   {
@@ -227,29 +227,13 @@
    "items_in_feed": 16,
    "new": 0,
    "status": "ok"
-  },
-  {
-   "feed": "Google Scholar 推送",
-   "url": "gmail",
-   "http": null,
-   "status": "ok",
-   "items_in_feed": 20,
-   "new": 9
-  },
-  {
-   "feed": "Stork 推送",
-   "url": "gmail",
-   "http": null,
-   "status": "ok",
-   "items_in_feed": 1,
-   "new": 0
   }
  ],
  "abstract_sources": {
-  "rss": 49,
-  "crossref": 145,
-  "openalex": 7,
-  "rss-short": 36,
-  "none": 0
+  "rss": 38,
+  "crossref": 178,
+  "openalex": 1,
+  "rss-short": 54,
+  "none": 1
  }
 }
