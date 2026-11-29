@@ -1,6 +1,6 @@
 {
- "date": "2026-11-28",
- "generated_at": "2026-11-28T02:55:54-06:00",
+ "date": "2026-11-29",
+ "generated_at": "2026-11-29T02:50:01-06:00",
  "bootstrap": false,
  "feeds": [
   {
@@ -8,15 +8,15 @@
    "url": "https://pubs.acs.org/rss/aamick/asap.xml",
    "http": 200,
    "items_in_feed": 22,
-   "new": 18,
+   "new": 0,
    "status": "ok"
   },
   {
    "feed": "Macromolecules",
    "url": "https://pubs.acs.org/rss/mamobx/asap.xml",
    "http": 200,
-   "items_in_feed": 3,
-   "new": 0,
+   "items_in_feed": 6,
+   "new": 5,
    "status": "ok"
   },
   {
@@ -24,7 +24,7 @@
    "url": "https://pubs.acs.org/rss/amlccd/asap.xml",
    "http": 200,
    "items_in_feed": 2,
-   "new": 1,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -32,15 +32,15 @@
    "url": "https://advanced.onlinelibrary.wiley.com/feed/15214095/most-recent",
    "http": 200,
    "items_in_feed": 549,
-   "new": 0,
+   "new": 15,
    "status": "ok"
   },
   {
    "feed": "Advanced Functional materials",
    "url": "https://advanced.onlinelibrary.wiley.com/feed/16163028/most-recent",
    "http": 200,
-   "items_in_feed": 619,
-   "new": 95,
+   "items_in_feed": 699,
+   "new": 140,
    "status": "ok"
   },
   {
@@ -56,7 +56,7 @@
    "url": "https://rss.sciencedirect.com/publication/science/13697021",
    "http": 200,
    "items_in_feed": 32,
-   "new": 1,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -72,15 +72,15 @@
    "url": "http://feeds.rsc.org/rss/mh",
    "http": 200,
    "items_in_feed": 4,
-   "new": 2,
+   "new": 0,
    "status": "ok"
   },
   {
    "feed": "JACS",
    "url": "https://pubs.acs.org/rss/jacsat/asap.xml",
    "http": 200,
-   "items_in_feed": 5,
-   "new": 4,
+   "items_in_feed": 9,
+   "new": 8,
    "status": "ok"
   },
   {
@@ -88,7 +88,7 @@
    "url": "https://onlinelibrary.wiley.com/feed/15213773/most-recent",
    "http": 200,
    "items_in_feed": 166,
-   "new": 19,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -120,7 +120,7 @@
    "url": "https://onlinelibrary.wiley.com/feed/16136829/most-recent",
    "http": 200,
    "items_in_feed": 580,
-   "new": 38,
+   "new": 27,
    "status": "ok"
   },
   {
@@ -128,7 +128,7 @@
    "url": "https://www.nature.com/nature.rss",
    "http": 200,
    "items_in_feed": 75,
-   "new": 10,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -136,7 +136,7 @@
    "url": "https://www.nature.com/ncomms.rss",
    "http": 200,
    "items_in_feed": 8,
-   "new": 5,
+   "new": 7,
    "status": "ok"
   },
   {
@@ -168,7 +168,7 @@
    "url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
    "http": 200,
    "items_in_feed": 86,
-   "new": 42,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -192,15 +192,15 @@
    "url": "https://rss.sciencedirect.com/publication/science/00796425",
    "http": 200,
    "items_in_feed": 34,
-   "new": 2,
+   "new": 0,
    "status": "ok"
   },
   {
    "feed": "Progress in Polymer Science",
    "url": "https://rss.sciencedirect.com/publication/science/00796700",
    "http": 200,
-   "items_in_feed": 8,
-   "new": 0,
+   "items_in_feed": 9,
+   "new": 1,
    "status": "ok"
   },
   {
@@ -217,7 +217,7 @@
    "url": "http://feeds.rsc.org/rss/cs",
    "http": 200,
    "items_in_feed": 5,
-   "new": 1,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -227,13 +227,29 @@
    "items_in_feed": 16,
    "new": 0,
    "status": "ok"
+  },
+  {
+   "feed": "Google Scholar 推送",
+   "url": "gmail",
+   "http": null,
+   "status": "ok",
+   "items_in_feed": 10,
+   "new": 5
+  },
+  {
+   "feed": "Stork 推送",
+   "url": "gmail",
+   "http": null,
+   "status": "ok",
+   "items_in_feed": 3,
+   "new": 3
   }
  ],
  "abstract_sources": {
-  "rss": 26,
-  "crossref": 187,
-  "openalex": 5,
-  "rss-short": 20,
+  "rss": 13,
+  "crossref": 180,
+  "openalex": 6,
+  "rss-short": 12,
   "none": 0
  }
 }
