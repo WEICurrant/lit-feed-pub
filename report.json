@@ -1,6 +1,6 @@
 {
- "date": "2026-11-29",
- "generated_at": "2026-11-29T02:50:01-06:00",
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30T03:54:31-06:00",
  "bootstrap": false,
  "feeds": [
   {
@@ -16,7 +16,7 @@
    "url": "https://pubs.acs.org/rss/mamobx/asap.xml",
    "http": 200,
    "items_in_feed": 6,
-   "new": 5,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -24,7 +24,7 @@
    "url": "https://pubs.acs.org/rss/amlccd/asap.xml",
    "http": 200,
    "items_in_feed": 2,
-   "new": 0,
+   "new": 1,
    "status": "ok"
   },
   {
@@ -32,7 +32,7 @@
    "url": "https://advanced.onlinelibrary.wiley.com/feed/15214095/most-recent",
    "http": 200,
    "items_in_feed": 549,
-   "new": 15,
+   "new": 18,
    "status": "ok"
   },
   {
@@ -40,7 +40,7 @@
    "url": "https://advanced.onlinelibrary.wiley.com/feed/16163028/most-recent",
    "http": 200,
    "items_in_feed": 699,
-   "new": 140,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -79,8 +79,8 @@
    "feed": "JACS",
    "url": "https://pubs.acs.org/rss/jacsat/asap.xml",
    "http": 200,
-   "items_in_feed": 9,
-   "new": 8,
+   "items_in_feed": 5,
+   "new": 4,
    "status": "ok"
   },
   {
@@ -88,7 +88,7 @@
    "url": "https://onlinelibrary.wiley.com/feed/15213773/most-recent",
    "http": 200,
    "items_in_feed": 166,
-   "new": 0,
+   "new": 37,
    "status": "ok"
   },
   {
@@ -120,7 +120,7 @@
    "url": "https://onlinelibrary.wiley.com/feed/16136829/most-recent",
    "http": 200,
    "items_in_feed": 580,
-   "new": 27,
+   "new": 22,
    "status": "ok"
   },
   {
@@ -136,7 +136,7 @@
    "url": "https://www.nature.com/ncomms.rss",
    "http": 200,
    "items_in_feed": 8,
-   "new": 7,
+   "new": 3,
    "status": "ok"
   },
   {
@@ -191,8 +191,8 @@
    "feed": "Progress in Materials Science",
    "url": "https://rss.sciencedirect.com/publication/science/00796425",
    "http": 200,
-   "items_in_feed": 34,
-   "new": 0,
+   "items_in_feed": 35,
+   "new": 1,
    "status": "ok"
   },
   {
@@ -200,15 +200,15 @@
    "url": "https://rss.sciencedirect.com/publication/science/00796700",
    "http": 200,
    "items_in_feed": 9,
-   "new": 1,
+   "new": 0,
    "status": "ok"
   },
   {
    "feed": "Chemical Reviews",
    "url": "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=chreay",
    "http": 403,
-   "items_in_feed": 4,
-   "new": 0,
+   "items_in_feed": 1,
+   "new": 1,
    "status": "crossref-fallback",
    "note": "HTTP 403 → Crossref by ISSN"
   },
@@ -227,29 +227,13 @@
    "items_in_feed": 16,
    "new": 0,
    "status": "ok"
-  },
-  {
-   "feed": "Google Scholar 推送",
-   "url": "gmail",
-   "http": null,
-   "status": "ok",
-   "items_in_feed": 10,
-   "new": 5
-  },
-  {
-   "feed": "Stork 推送",
-   "url": "gmail",
-   "http": null,
-   "status": "ok",
-   "items_in_feed": 3,
-   "new": 3
   }
  ],
  "abstract_sources": {
-  "rss": 13,
-  "crossref": 180,
-  "openalex": 6,
-  "rss-short": 12,
+  "rss": 5,
+  "crossref": 77,
+  "openalex": 0,
+  "rss-short": 5,
   "none": 0
  }
 }
