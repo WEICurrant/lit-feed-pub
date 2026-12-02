@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "generated_at": "2026-12-02T08:26:21-06:00",
+ "generated_at": "2026-12-02T10:51:33-06:00",
  "bootstrap": false,
  "feeds": [
   {
@@ -8,7 +8,7 @@
    "url": "https://pubs.acs.org/rss/aamick/asap.xml",
    "http": 200,
    "items_in_feed": 26,
-   "new": 22,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -24,7 +24,7 @@
    "url": "https://pubs.acs.org/rss/amlccd/asap.xml",
    "http": 200,
    "items_in_feed": 2,
-   "new": 1,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -32,7 +32,7 @@
    "url": "https://advanced.onlinelibrary.wiley.com/feed/15214095/most-recent",
    "http": 200,
    "items_in_feed": 133,
-   "new": 84,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -63,8 +63,8 @@
    "feed": "Matter",
    "url": "https://www.cell.com/matter/current.rss",
    "http": 200,
-   "items_in_feed": 26,
-   "new": 0,
+   "items_in_feed": 24,
+   "new": 16,
    "status": "ok"
   },
   {
@@ -80,7 +80,7 @@
    "url": "https://pubs.acs.org/rss/jacsat/asap.xml",
    "http": 200,
    "items_in_feed": 17,
-   "new": 16,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -88,7 +88,7 @@
    "url": "https://onlinelibrary.wiley.com/feed/15213773/most-recent",
    "http": 200,
    "items_in_feed": 193,
-   "new": 133,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -96,7 +96,7 @@
    "url": "https://www.pnas.org/action/showFeed?type=searchTopic&taxonomyCode=topic&tagCode=chem",
    "http": 200,
    "items_in_feed": 22,
-   "new": 2,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -104,7 +104,7 @@
    "url": "https://www.pnas.org/action/showFeed?type=searchTopic&taxonomyCode=topic&tagCode=app-phys",
    "http": 200,
    "items_in_feed": 23,
-   "new": 1,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -120,7 +120,7 @@
    "url": "https://onlinelibrary.wiley.com/feed/16136829/most-recent",
    "http": 200,
    "items_in_feed": 152,
-   "new": 105,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -128,7 +128,7 @@
    "url": "https://www.nature.com/nature.rss",
    "http": 200,
    "items_in_feed": 75,
-   "new": 6,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -136,7 +136,7 @@
    "url": "https://www.nature.com/ncomms.rss",
    "http": 200,
    "items_in_feed": 8,
-   "new": 8,
+   "new": 2,
    "status": "ok"
   },
   {
@@ -217,7 +217,7 @@
    "url": "http://feeds.rsc.org/rss/cs",
    "http": 200,
    "items_in_feed": 4,
-   "new": 2,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -230,10 +230,10 @@
   }
  ],
  "abstract_sources": {
-  "rss": 40,
-  "crossref": 306,
-  "openalex": 8,
-  "rss-short": 26,
+  "rss": 9,
+  "crossref": 1,
+  "openalex": 0,
+  "rss-short": 8,
   "none": 0
  }
 }
