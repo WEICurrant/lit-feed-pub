@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "generated_at": "2026-12-02T10:51:33-06:00",
+ "generated_at": "2026-12-02T16:46:58-06:00",
  "bootstrap": false,
  "feeds": [
   {
@@ -64,7 +64,7 @@
    "url": "https://www.cell.com/matter/current.rss",
    "http": 200,
    "items_in_feed": 24,
-   "new": 16,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -103,8 +103,8 @@
    "feed": "PNAS-Applied Physical Science",
    "url": "https://www.pnas.org/action/showFeed?type=searchTopic&taxonomyCode=topic&tagCode=app-phys",
    "http": 200,
-   "items_in_feed": 23,
-   "new": 0,
+   "items_in_feed": 26,
+   "new": 3,
    "status": "ok"
   },
   {
@@ -128,7 +128,7 @@
    "url": "https://www.nature.com/nature.rss",
    "http": 200,
    "items_in_feed": 75,
-   "new": 0,
+   "new": 43,
    "status": "ok"
   },
   {
@@ -136,7 +136,7 @@
    "url": "https://www.nature.com/ncomms.rss",
    "http": 200,
    "items_in_feed": 8,
-   "new": 2,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -167,8 +167,8 @@
    "feed": "Science Advances",
    "url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
    "http": 200,
-   "items_in_feed": 86,
-   "new": 0,
+   "items_in_feed": 39,
+   "new": 39,
    "status": "ok"
   },
   {
@@ -227,13 +227,29 @@
    "items_in_feed": 16,
    "new": 0,
    "status": "ok"
+  },
+  {
+   "feed": "GPT 每周检索",
+   "url": "gmail",
+   "http": null,
+   "status": "ok",
+   "items_in_feed": 9,
+   "new": 5
+  },
+  {
+   "feed": "Perplexity 检索",
+   "url": "gmail",
+   "http": null,
+   "status": "ok",
+   "items_in_feed": 13,
+   "new": 10
   }
  ],
  "abstract_sources": {
-  "rss": 9,
-  "crossref": 1,
-  "openalex": 0,
-  "rss-short": 8,
+  "rss": 0,
+  "crossref": 63,
+  "openalex": 5,
+  "rss-short": 32,
   "none": 0
  }
 }
