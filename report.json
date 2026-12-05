@@ -1,14 +1,14 @@
 {
- "date": "2026-12-04",
- "generated_at": "2026-12-04T20:56:03-06:00",
+ "date": "2026-12-05",
+ "generated_at": "2026-12-05T03:09:02-06:00",
  "bootstrap": false,
  "feeds": [
   {
    "feed": "ACS Applied Materials & Interfaces",
    "url": "https://pubs.acs.org/rss/aamick/asap.xml",
    "http": 200,
-   "items_in_feed": 25,
-   "new": 0,
+   "items_in_feed": 19,
+   "new": 14,
    "status": "ok"
   },
   {
@@ -71,16 +71,16 @@
    "feed": "Materials Horizons",
    "url": "http://feeds.rsc.org/rss/mh",
    "http": 200,
-   "items_in_feed": 2,
-   "new": 0,
+   "items_in_feed": 3,
+   "new": 2,
    "status": "ok"
   },
   {
    "feed": "JACS",
    "url": "https://pubs.acs.org/rss/jacsat/asap.xml",
    "http": 200,
-   "items_in_feed": 14,
-   "new": 0,
+   "items_in_feed": 16,
+   "new": 14,
    "status": "ok"
   },
   {
@@ -104,7 +104,7 @@
    "url": "https://www.pnas.org/action/showFeed?type=searchTopic&taxonomyCode=topic&tagCode=app-phys",
    "http": 200,
    "items_in_feed": 25,
-   "new": 1,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -136,7 +136,7 @@
    "url": "https://www.nature.com/ncomms.rss",
    "http": 200,
    "items_in_feed": 8,
-   "new": 1,
+   "new": 7,
    "status": "ok"
   },
   {
@@ -207,7 +207,7 @@
    "feed": "Chemical Reviews",
    "url": "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=chreay",
    "http": 403,
-   "items_in_feed": 6,
+   "items_in_feed": 4,
    "new": 0,
    "status": "crossref-fallback",
    "note": "HTTP 403 → Crossref by ISSN"
@@ -230,10 +230,10 @@
   }
  ],
  "abstract_sources": {
-  "rss": 0,
-  "crossref": 2,
+  "rss": 30,
+  "crossref": 1,
   "openalex": 0,
-  "rss-short": 0,
+  "rss-short": 6,
   "none": 0
  }
 }
