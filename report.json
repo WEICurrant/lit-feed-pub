@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "generated_at": "2026-12-04T17:54:29-06:00",
+ "generated_at": "2026-12-04T20:56:03-06:00",
  "bootstrap": false,
  "feeds": [
   {
@@ -103,8 +103,8 @@
    "feed": "PNAS-Applied Physical Science",
    "url": "https://www.pnas.org/action/showFeed?type=searchTopic&taxonomyCode=topic&tagCode=app-phys",
    "http": 200,
-   "items_in_feed": 24,
-   "new": 0,
+   "items_in_feed": 25,
+   "new": 1,
    "status": "ok"
   },
   {
@@ -112,7 +112,7 @@
    "url": "https://www.pnas.org/action/showFeed?type=searchTopic&taxonomyCode=topic&tagCode=eng",
    "http": 200,
    "items_in_feed": 20,
-   "new": 1,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -128,7 +128,7 @@
    "url": "https://www.nature.com/nature.rss",
    "http": 200,
    "items_in_feed": 75,
-   "new": 7,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -136,7 +136,7 @@
    "url": "https://www.nature.com/ncomms.rss",
    "http": 200,
    "items_in_feed": 8,
-   "new": 8,
+   "new": 1,
    "status": "ok"
   },
   {
@@ -144,7 +144,7 @@
    "url": "https://www.nature.com/nmat.rss",
    "http": 200,
    "items_in_feed": 8,
-   "new": 4,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -168,7 +168,7 @@
    "url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
    "http": 200,
    "items_in_feed": 80,
-   "new": 41,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -192,7 +192,7 @@
    "url": "https://rss.sciencedirect.com/publication/science/00796425",
    "http": 200,
    "items_in_feed": 38,
-   "new": 1,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -208,7 +208,7 @@
    "url": "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=chreay",
    "http": 403,
    "items_in_feed": 6,
-   "new": 1,
+   "new": 0,
    "status": "crossref-fallback",
    "note": "HTTP 403 → Crossref by ISSN"
   },
@@ -231,9 +231,9 @@
  ],
  "abstract_sources": {
   "rss": 0,
-  "crossref": 41,
+  "crossref": 2,
   "openalex": 0,
-  "rss-short": 22,
+  "rss-short": 0,
   "none": 0
  }
 }
