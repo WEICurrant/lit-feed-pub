@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "generated_at": "2026-12-08T01:09:15-06:00",
+ "generated_at": "2026-12-08T05:53:17-06:00",
  "bootstrap": false,
  "feeds": [
   {
@@ -32,15 +32,15 @@
    "url": "https://advanced.onlinelibrary.wiley.com/feed/15214095/most-recent",
    "http": 200,
    "items_in_feed": 193,
-   "new": 0,
+   "new": 27,
    "status": "ok"
   },
   {
    "feed": "Advanced Functional materials",
    "url": "https://advanced.onlinelibrary.wiley.com/feed/16163028/most-recent",
    "http": 200,
-   "items_in_feed": 139,
-   "new": 0,
+   "items_in_feed": 223,
+   "new": 123,
    "status": "ok"
   },
   {
@@ -87,8 +87,8 @@
    "feed": "Angewandte Chemie",
    "url": "https://onlinelibrary.wiley.com/feed/15213773/most-recent",
    "http": 200,
-   "items_in_feed": 193,
-   "new": 0,
+   "items_in_feed": 157,
+   "new": 124,
    "status": "ok"
   },
   {
@@ -120,7 +120,7 @@
    "url": "https://onlinelibrary.wiley.com/feed/16136829/most-recent",
    "http": 200,
    "items_in_feed": 242,
-   "new": 0,
+   "new": 21,
    "status": "ok"
   },
   {
@@ -128,7 +128,7 @@
    "url": "https://www.nature.com/nature.rss",
    "http": 200,
    "items_in_feed": 75,
-   "new": 0,
+   "new": 6,
    "status": "ok"
   },
   {
@@ -136,7 +136,7 @@
    "url": "https://www.nature.com/ncomms.rss",
    "http": 200,
    "items_in_feed": 8,
-   "new": 2,
+   "new": 4,
    "status": "ok"
   },
   {
@@ -144,7 +144,7 @@
    "url": "https://www.nature.com/nmat.rss",
    "http": 200,
    "items_in_feed": 8,
-   "new": 0,
+   "new": 2,
    "status": "ok"
   },
   {
@@ -231,9 +231,9 @@
  ],
  "abstract_sources": {
   "rss": 0,
-  "crossref": 0,
-  "openalex": 0,
-  "rss-short": 2,
+  "crossref": 278,
+  "openalex": 6,
+  "rss-short": 23,
   "none": 0
  }
 }
