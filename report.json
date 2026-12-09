@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "generated_at": "2026-12-08T05:53:17-06:00",
+ "generated_at": "2026-12-08T20:36:01-06:00",
  "bootstrap": false,
  "feeds": [
   {
@@ -32,7 +32,7 @@
    "url": "https://advanced.onlinelibrary.wiley.com/feed/15214095/most-recent",
    "http": 200,
    "items_in_feed": 193,
-   "new": 27,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -40,7 +40,7 @@
    "url": "https://advanced.onlinelibrary.wiley.com/feed/16163028/most-recent",
    "http": 200,
    "items_in_feed": 223,
-   "new": 123,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -55,8 +55,8 @@
    "feed": "Materials Today",
    "url": "https://rss.sciencedirect.com/publication/science/13697021",
    "http": 200,
-   "items_in_feed": 36,
-   "new": 0,
+   "items_in_feed": 37,
+   "new": 1,
    "status": "ok"
   },
   {
@@ -88,7 +88,7 @@
    "url": "https://onlinelibrary.wiley.com/feed/15213773/most-recent",
    "http": 200,
    "items_in_feed": 157,
-   "new": 124,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -96,15 +96,15 @@
    "url": "https://www.pnas.org/action/showFeed?type=searchTopic&taxonomyCode=topic&tagCode=chem",
    "http": 200,
    "items_in_feed": 20,
-   "new": 0,
+   "new": 2,
    "status": "ok"
   },
   {
    "feed": "PNAS-Applied Physical Science",
    "url": "https://www.pnas.org/action/showFeed?type=searchTopic&taxonomyCode=topic&tagCode=app-phys",
    "http": 200,
-   "items_in_feed": 26,
-   "new": 0,
+   "items_in_feed": 27,
+   "new": 1,
    "status": "ok"
   },
   {
@@ -120,7 +120,7 @@
    "url": "https://onlinelibrary.wiley.com/feed/16136829/most-recent",
    "http": 200,
    "items_in_feed": 242,
-   "new": 21,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -128,7 +128,7 @@
    "url": "https://www.nature.com/nature.rss",
    "http": 200,
    "items_in_feed": 75,
-   "new": 6,
+   "new": 11,
    "status": "ok"
   },
   {
@@ -136,7 +136,7 @@
    "url": "https://www.nature.com/ncomms.rss",
    "http": 200,
    "items_in_feed": 8,
-   "new": 4,
+   "new": 3,
    "status": "ok"
   },
   {
@@ -144,7 +144,7 @@
    "url": "https://www.nature.com/nmat.rss",
    "http": 200,
    "items_in_feed": 8,
-   "new": 2,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -231,9 +231,9 @@
  ],
  "abstract_sources": {
   "rss": 0,
-  "crossref": 278,
-  "openalex": 6,
-  "rss-short": 23,
+  "crossref": 2,
+  "openalex": 0,
+  "rss-short": 16,
   "none": 0
  }
 }
