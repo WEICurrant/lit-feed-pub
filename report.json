@@ -1,14 +1,14 @@
 {
  "date": "2026-12-08",
- "generated_at": "2026-12-08T20:36:01-06:00",
+ "generated_at": "2026-12-08T23:53:40-06:00",
  "bootstrap": false,
  "feeds": [
   {
    "feed": "ACS Applied Materials & Interfaces",
    "url": "https://pubs.acs.org/rss/aamick/asap.xml",
    "http": 200,
-   "items_in_feed": 40,
-   "new": 0,
+   "items_in_feed": 25,
+   "new": 15,
    "status": "ok"
   },
   {
@@ -16,7 +16,7 @@
    "url": "https://pubs.acs.org/rss/mamobx/asap.xml",
    "http": 200,
    "items_in_feed": 7,
-   "new": 0,
+   "new": 6,
    "status": "ok"
   },
   {
@@ -56,7 +56,7 @@
    "url": "https://rss.sciencedirect.com/publication/science/13697021",
    "http": 200,
    "items_in_feed": 37,
-   "new": 1,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -79,8 +79,8 @@
    "feed": "JACS",
    "url": "https://pubs.acs.org/rss/jacsat/asap.xml",
    "http": 200,
-   "items_in_feed": 27,
-   "new": 0,
+   "items_in_feed": 14,
+   "new": 13,
    "status": "ok"
   },
   {
@@ -96,7 +96,7 @@
    "url": "https://www.pnas.org/action/showFeed?type=searchTopic&taxonomyCode=topic&tagCode=chem",
    "http": 200,
    "items_in_feed": 20,
-   "new": 2,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -104,7 +104,7 @@
    "url": "https://www.pnas.org/action/showFeed?type=searchTopic&taxonomyCode=topic&tagCode=app-phys",
    "http": 200,
    "items_in_feed": 27,
-   "new": 1,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -128,7 +128,7 @@
    "url": "https://www.nature.com/nature.rss",
    "http": 200,
    "items_in_feed": 75,
-   "new": 11,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -136,7 +136,7 @@
    "url": "https://www.nature.com/ncomms.rss",
    "http": 200,
    "items_in_feed": 8,
-   "new": 3,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -217,7 +217,7 @@
    "url": "http://feeds.rsc.org/rss/cs",
    "http": 200,
    "items_in_feed": 2,
-   "new": 0,
+   "new": 1,
    "status": "ok"
   },
   {
@@ -230,10 +230,10 @@
   }
  ],
  "abstract_sources": {
-  "rss": 0,
-  "crossref": 2,
+  "rss": 34,
+  "crossref": 0,
   "openalex": 0,
-  "rss-short": 16,
+  "rss-short": 1,
   "none": 0
  }
 }
