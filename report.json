@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "generated_at": "2026-12-11T04:56:02-06:00",
+ "generated_at": "2026-12-11T10:27:47-06:00",
  "bootstrap": false,
  "feeds": [
   {
@@ -32,7 +32,7 @@
    "url": "https://advanced.onlinelibrary.wiley.com/feed/15214095/most-recent",
    "http": 200,
    "items_in_feed": 263,
-   "new": 7,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -40,7 +40,7 @@
    "url": "https://advanced.onlinelibrary.wiley.com/feed/16163028/most-recent",
    "http": 200,
    "items_in_feed": 223,
-   "new": 34,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -48,7 +48,7 @@
    "url": "https://rss.sciencedirect.com/publication/science/25902385",
    "http": 200,
    "items_in_feed": 71,
-   "new": 0,
+   "new": 3,
    "status": "ok"
   },
   {
@@ -88,7 +88,7 @@
    "url": "https://onlinelibrary.wiley.com/feed/15213773/most-recent",
    "http": 200,
    "items_in_feed": 157,
-   "new": 23,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -112,7 +112,7 @@
    "url": "https://www.pnas.org/action/showFeed?type=searchTopic&taxonomyCode=topic&tagCode=eng",
    "http": 200,
    "items_in_feed": 20,
-   "new": 0,
+   "new": 2,
    "status": "ok"
   },
   {
@@ -120,7 +120,7 @@
    "url": "https://onlinelibrary.wiley.com/feed/16136829/most-recent",
    "http": 200,
    "items_in_feed": 324,
-   "new": 7,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -128,7 +128,7 @@
    "url": "https://www.nature.com/nature.rss",
    "http": 200,
    "items_in_feed": 75,
-   "new": 0,
+   "new": 3,
    "status": "ok"
   },
   {
@@ -136,7 +136,7 @@
    "url": "https://www.nature.com/ncomms.rss",
    "http": 200,
    "items_in_feed": 8,
-   "new": 0,
+   "new": 5,
    "status": "ok"
   },
   {
@@ -144,7 +144,7 @@
    "url": "https://www.nature.com/nmat.rss",
    "http": 200,
    "items_in_feed": 8,
-   "new": 1,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -199,8 +199,8 @@
    "feed": "Progress in Polymer Science",
    "url": "https://rss.sciencedirect.com/publication/science/00796700",
    "http": 200,
-   "items_in_feed": 10,
-   "new": 0,
+   "items_in_feed": 11,
+   "new": 1,
    "status": "ok"
   },
   {
@@ -231,9 +231,9 @@
  ],
  "abstract_sources": {
   "rss": 0,
-  "crossref": 71,
+  "crossref": 3,
   "openalex": 0,
-  "rss-short": 1,
+  "rss-short": 11,
   "none": 0
  }
 }
