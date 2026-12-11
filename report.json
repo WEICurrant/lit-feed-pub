@@ -1,6 +1,6 @@
 {
- "date": "2026-12-10",
- "generated_at": "2026-12-10T09:25:52-06:00",
+ "date": "2026-12-11",
+ "generated_at": "2026-12-11T02:32:17-06:00",
  "bootstrap": false,
  "feeds": [
   {
@@ -8,23 +8,23 @@
    "url": "https://pubs.acs.org/rss/aamick/asap.xml",
    "http": 200,
    "items_in_feed": 25,
-   "new": 0,
+   "new": 18,
    "status": "ok"
   },
   {
    "feed": "Macromolecules",
    "url": "https://pubs.acs.org/rss/mamobx/asap.xml",
    "http": 200,
-   "items_in_feed": 7,
-   "new": 0,
+   "items_in_feed": 9,
+   "new": 7,
    "status": "ok"
   },
   {
    "feed": "Macro Letters",
    "url": "https://pubs.acs.org/rss/amlccd/asap.xml",
    "http": 200,
-   "items_in_feed": 2,
-   "new": 0,
+   "items_in_feed": 3,
+   "new": 2,
    "status": "ok"
   },
   {
@@ -79,8 +79,8 @@
    "feed": "JACS",
    "url": "https://pubs.acs.org/rss/jacsat/asap.xml",
    "http": 200,
-   "items_in_feed": 17,
-   "new": 0,
+   "items_in_feed": 21,
+   "new": 20,
    "status": "ok"
   },
   {
@@ -96,15 +96,15 @@
    "url": "https://www.pnas.org/action/showFeed?type=searchTopic&taxonomyCode=topic&tagCode=chem",
    "http": 200,
    "items_in_feed": 20,
-   "new": 2,
+   "new": 0,
    "status": "ok"
   },
   {
    "feed": "PNAS-Applied Physical Science",
    "url": "https://www.pnas.org/action/showFeed?type=searchTopic&taxonomyCode=topic&tagCode=app-phys",
    "http": 200,
-   "items_in_feed": 27,
-   "new": 0,
+   "items_in_feed": 21,
+   "new": 2,
    "status": "ok"
   },
   {
@@ -112,7 +112,7 @@
    "url": "https://www.pnas.org/action/showFeed?type=searchTopic&taxonomyCode=topic&tagCode=eng",
    "http": 200,
    "items_in_feed": 20,
-   "new": 1,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -128,7 +128,7 @@
    "url": "https://www.nature.com/nature.rss",
    "http": 200,
    "items_in_feed": 75,
-   "new": 7,
+   "new": 6,
    "status": "ok"
   },
   {
@@ -136,7 +136,7 @@
    "url": "https://www.nature.com/ncomms.rss",
    "http": 200,
    "items_in_feed": 8,
-   "new": 6,
+   "new": 8,
    "status": "ok"
   },
   {
@@ -160,7 +160,7 @@
    "url": "https://www.nature.com/natrevmats.rss",
    "http": 200,
    "items_in_feed": 8,
-   "new": 0,
+   "new": 2,
    "status": "ok"
   },
   {
@@ -175,16 +175,16 @@
    "feed": "Science-First Release, Latest online",
    "url": "https://www.science.org/action/showFeed?type=axatoc&feed=rss&jc=science",
    "http": 200,
-   "items_in_feed": 19,
-   "new": 0,
+   "items_in_feed": 21,
+   "new": 4,
    "status": "ok"
   },
   {
    "feed": "Science-Table of Contents, Latest Journal Issue",
    "url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
    "http": 200,
-   "items_in_feed": 39,
-   "new": 0,
+   "items_in_feed": 42,
+   "new": 40,
    "status": "ok"
   },
   {
@@ -207,8 +207,8 @@
    "feed": "Chemical Reviews",
    "url": "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=chreay",
    "http": 403,
-   "items_in_feed": 3,
-   "new": 0,
+   "items_in_feed": 7,
+   "new": 4,
    "status": "crossref-fallback",
    "note": "HTTP 403 → Crossref by ISSN"
   },
@@ -217,7 +217,7 @@
    "url": "http://feeds.rsc.org/rss/cs",
    "http": 200,
    "items_in_feed": 4,
-   "new": 0,
+   "new": 1,
    "status": "ok"
   },
   {
@@ -230,10 +230,10 @@
   }
  ],
  "abstract_sources": {
-  "rss": 0,
-  "crossref": 5,
+  "rss": 48,
+  "crossref": 28,
   "openalex": 0,
-  "rss-short": 11,
+  "rss-short": 38,
   "none": 0
  }
 }
