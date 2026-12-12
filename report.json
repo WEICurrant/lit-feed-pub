@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "generated_at": "2026-12-12T02:45:37-06:00",
+ "generated_at": "2026-12-12T05:12:56-06:00",
  "bootstrap": false,
  "feeds": [
   {
@@ -8,7 +8,7 @@
    "url": "https://pubs.acs.org/rss/aamick/asap.xml",
    "http": 200,
    "items_in_feed": 15,
-   "new": 13,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -16,7 +16,7 @@
    "url": "https://pubs.acs.org/rss/mamobx/asap.xml",
    "http": 200,
    "items_in_feed": 4,
-   "new": 3,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -32,7 +32,7 @@
    "url": "https://advanced.onlinelibrary.wiley.com/feed/15214095/most-recent",
    "http": 200,
    "items_in_feed": 263,
-   "new": 0,
+   "new": 4,
    "status": "ok"
   },
   {
@@ -40,7 +40,7 @@
    "url": "https://advanced.onlinelibrary.wiley.com/feed/16163028/most-recent",
    "http": 200,
    "items_in_feed": 223,
-   "new": 0,
+   "new": 10,
    "status": "ok"
   },
   {
@@ -80,7 +80,7 @@
    "url": "https://pubs.acs.org/rss/jacsat/asap.xml",
    "http": 200,
    "items_in_feed": 23,
-   "new": 22,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -88,7 +88,7 @@
    "url": "https://onlinelibrary.wiley.com/feed/15213773/most-recent",
    "http": 200,
    "items_in_feed": 157,
-   "new": 0,
+   "new": 13,
    "status": "ok"
   },
   {
@@ -96,7 +96,7 @@
    "url": "https://www.pnas.org/action/showFeed?type=searchTopic&taxonomyCode=topic&tagCode=chem",
    "http": 200,
    "items_in_feed": 21,
-   "new": 2,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -104,7 +104,7 @@
    "url": "https://www.pnas.org/action/showFeed?type=searchTopic&taxonomyCode=topic&tagCode=app-phys",
    "http": 200,
    "items_in_feed": 22,
-   "new": 1,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -120,7 +120,7 @@
    "url": "https://onlinelibrary.wiley.com/feed/16136829/most-recent",
    "http": 200,
    "items_in_feed": 324,
-   "new": 0,
+   "new": 7,
    "status": "ok"
   },
   {
@@ -128,7 +128,7 @@
    "url": "https://www.nature.com/nature.rss",
    "http": 200,
    "items_in_feed": 75,
-   "new": 6,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -136,7 +136,7 @@
    "url": "https://www.nature.com/ncomms.rss",
    "http": 200,
    "items_in_feed": 8,
-   "new": 8,
+   "new": 2,
    "status": "ok"
   },
   {
@@ -168,7 +168,7 @@
    "url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
    "http": 200,
    "items_in_feed": 76,
-   "new": 38,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -191,7 +191,7 @@
    "feed": "Progress in Materials Science",
    "url": "https://rss.sciencedirect.com/publication/science/00796425",
    "http": 200,
-   "items_in_feed": 41,
+   "items_in_feed": 42,
    "new": 1,
    "status": "ok"
   },
@@ -217,7 +217,7 @@
    "url": "http://feeds.rsc.org/rss/cs",
    "http": 200,
    "items_in_feed": 5,
-   "new": 4,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -230,10 +230,10 @@
   }
  ],
  "abstract_sources": {
-  "rss": 42,
-  "crossref": 38,
-  "openalex": 0,
-  "rss-short": 18,
+  "rss": 0,
+  "crossref": 34,
+  "openalex": 1,
+  "rss-short": 2,
   "none": 0
  }
 }
