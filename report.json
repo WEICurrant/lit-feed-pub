@@ -1,22 +1,22 @@
 {
- "date": "2026-12-11",
- "generated_at": "2026-12-11T10:27:47-06:00",
+ "date": "2026-12-12",
+ "generated_at": "2026-12-12T02:45:37-06:00",
  "bootstrap": false,
  "feeds": [
   {
    "feed": "ACS Applied Materials & Interfaces",
    "url": "https://pubs.acs.org/rss/aamick/asap.xml",
    "http": 200,
-   "items_in_feed": 25,
-   "new": 0,
+   "items_in_feed": 15,
+   "new": 13,
    "status": "ok"
   },
   {
    "feed": "Macromolecules",
    "url": "https://pubs.acs.org/rss/mamobx/asap.xml",
    "http": 200,
-   "items_in_feed": 9,
-   "new": 0,
+   "items_in_feed": 4,
+   "new": 3,
    "status": "ok"
   },
   {
@@ -48,7 +48,7 @@
    "url": "https://rss.sciencedirect.com/publication/science/25902385",
    "http": 200,
    "items_in_feed": 71,
-   "new": 3,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -79,8 +79,8 @@
    "feed": "JACS",
    "url": "https://pubs.acs.org/rss/jacsat/asap.xml",
    "http": 200,
-   "items_in_feed": 21,
-   "new": 0,
+   "items_in_feed": 23,
+   "new": 22,
    "status": "ok"
   },
   {
@@ -95,16 +95,16 @@
    "feed": "PNAS-Chemistry",
    "url": "https://www.pnas.org/action/showFeed?type=searchTopic&taxonomyCode=topic&tagCode=chem",
    "http": 200,
-   "items_in_feed": 20,
-   "new": 0,
+   "items_in_feed": 21,
+   "new": 2,
    "status": "ok"
   },
   {
    "feed": "PNAS-Applied Physical Science",
    "url": "https://www.pnas.org/action/showFeed?type=searchTopic&taxonomyCode=topic&tagCode=app-phys",
    "http": 200,
-   "items_in_feed": 21,
-   "new": 0,
+   "items_in_feed": 22,
+   "new": 1,
    "status": "ok"
   },
   {
@@ -112,7 +112,7 @@
    "url": "https://www.pnas.org/action/showFeed?type=searchTopic&taxonomyCode=topic&tagCode=eng",
    "http": 200,
    "items_in_feed": 20,
-   "new": 2,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -128,7 +128,7 @@
    "url": "https://www.nature.com/nature.rss",
    "http": 200,
    "items_in_feed": 75,
-   "new": 3,
+   "new": 6,
    "status": "ok"
   },
   {
@@ -136,7 +136,7 @@
    "url": "https://www.nature.com/ncomms.rss",
    "http": 200,
    "items_in_feed": 8,
-   "new": 5,
+   "new": 8,
    "status": "ok"
   },
   {
@@ -167,8 +167,8 @@
    "feed": "Science Advances",
    "url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
    "http": 200,
-   "items_in_feed": 38,
-   "new": 0,
+   "items_in_feed": 76,
+   "new": 38,
    "status": "ok"
   },
   {
@@ -191,8 +191,8 @@
    "feed": "Progress in Materials Science",
    "url": "https://rss.sciencedirect.com/publication/science/00796425",
    "http": 200,
-   "items_in_feed": 40,
-   "new": 0,
+   "items_in_feed": 41,
+   "new": 1,
    "status": "ok"
   },
   {
@@ -200,7 +200,7 @@
    "url": "https://rss.sciencedirect.com/publication/science/00796700",
    "http": 200,
    "items_in_feed": 11,
-   "new": 1,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -216,8 +216,8 @@
    "feed": "Chemical Society Reviews",
    "url": "http://feeds.rsc.org/rss/cs",
    "http": 200,
-   "items_in_feed": 4,
-   "new": 0,
+   "items_in_feed": 5,
+   "new": 4,
    "status": "ok"
   },
   {
@@ -230,10 +230,10 @@
   }
  ],
  "abstract_sources": {
-  "rss": 0,
-  "crossref": 3,
+  "rss": 42,
+  "crossref": 38,
   "openalex": 0,
-  "rss-short": 11,
+  "rss-short": 18,
   "none": 0
  }
 }
