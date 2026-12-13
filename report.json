@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "generated_at": "2026-12-13T03:09:03-06:00",
+ "generated_at": "2026-12-13T08:29:28-06:00",
  "bootstrap": false,
  "feeds": [
   {
@@ -136,7 +136,7 @@
    "url": "https://www.nature.com/ncomms.rss",
    "http": 200,
    "items_in_feed": 8,
-   "new": 6,
+   "new": 2,
    "status": "ok"
   },
   {
@@ -233,7 +233,7 @@
   "rss": 0,
   "crossref": 0,
   "openalex": 0,
-  "rss-short": 6,
+  "rss-short": 2,
   "none": 0
  }
 }
