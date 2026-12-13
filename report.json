@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "generated_at": "2026-12-13T00:51:43-06:00",
+ "generated_at": "2026-12-13T03:09:03-06:00",
  "bootstrap": false,
  "feeds": [
   {
@@ -231,9 +231,9 @@
  ],
  "abstract_sources": {
   "rss": 0,
-  "crossref": 1,
+  "crossref": 0,
   "openalex": 0,
-  "rss-short": 5,
+  "rss-short": 6,
   "none": 0
  }
 }
