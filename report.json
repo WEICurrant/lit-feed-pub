@@ -1,6 +1,6 @@
 {
- "date": "2026-12-12",
- "generated_at": "2026-12-12T09:38:27-06:00",
+ "date": "2026-12-13",
+ "generated_at": "2026-12-13T00:51:43-06:00",
  "bootstrap": false,
  "feeds": [
   {
@@ -56,7 +56,7 @@
    "url": "https://rss.sciencedirect.com/publication/science/13697021",
    "http": 200,
    "items_in_feed": 41,
-   "new": 1,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -136,7 +136,7 @@
    "url": "https://www.nature.com/ncomms.rss",
    "http": 200,
    "items_in_feed": 8,
-   "new": 4,
+   "new": 6,
    "status": "ok"
   },
   {
@@ -231,7 +231,7 @@
  ],
  "abstract_sources": {
   "rss": 0,
-  "crossref": 0,
+  "crossref": 1,
   "openalex": 0,
   "rss-short": 5,
   "none": 0
