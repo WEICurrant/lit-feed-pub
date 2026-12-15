@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "generated_at": "2026-12-15T09:28:06-06:00",
+ "generated_at": "2026-12-15T14:22:26-06:00",
  "bootstrap": false,
  "feeds": [
   {
@@ -32,7 +32,7 @@
    "url": "https://advanced.onlinelibrary.wiley.com/feed/15214095/most-recent",
    "http": 200,
    "items_in_feed": 302,
-   "new": 0,
+   "new": 7,
    "status": "ok"
   },
   {
@@ -48,7 +48,7 @@
    "url": "https://rss.sciencedirect.com/publication/science/25902385",
    "http": 200,
    "items_in_feed": 71,
-   "new": 1,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -128,7 +128,7 @@
    "url": "https://www.nature.com/nature.rss",
    "http": 200,
    "items_in_feed": 75,
-   "new": 11,
+   "new": 2,
    "status": "ok"
   },
   {
@@ -136,7 +136,7 @@
    "url": "https://www.nature.com/ncomms.rss",
    "http": 200,
    "items_in_feed": 8,
-   "new": 6,
+   "new": 2,
    "status": "ok"
   },
   {
@@ -144,7 +144,7 @@
    "url": "https://www.nature.com/nmat.rss",
    "http": 200,
    "items_in_feed": 8,
-   "new": 2,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -152,7 +152,7 @@
    "url": "https://www.nature.com/subjects/gels-and-hydrogels.rss",
    "http": 200,
    "items_in_feed": 30,
-   "new": 1,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -231,9 +231,9 @@
  ],
  "abstract_sources": {
   "rss": 0,
-  "crossref": 1,
+  "crossref": 8,
   "openalex": 0,
-  "rss-short": 19,
-  "none": 1
+  "rss-short": 3,
+  "none": 0
  }
 }
