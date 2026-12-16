@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "generated_at": "2026-12-16T06:28:03-06:00",
+ "generated_at": "2026-12-16T17:26:13-06:00",
  "bootstrap": false,
  "feeds": [
   {
@@ -32,7 +32,7 @@
    "url": "https://advanced.onlinelibrary.wiley.com/feed/15214095/most-recent",
    "http": 200,
    "items_in_feed": 302,
-   "new": 5,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -88,15 +88,15 @@
    "url": "https://onlinelibrary.wiley.com/feed/15213773/most-recent",
    "http": 200,
    "items_in_feed": 169,
-   "new": 18,
+   "new": 0,
    "status": "ok"
   },
   {
    "feed": "PNAS-Chemistry",
    "url": "https://www.pnas.org/action/showFeed?type=searchTopic&taxonomyCode=topic&tagCode=chem",
    "http": 200,
-   "items_in_feed": 21,
-   "new": 0,
+   "items_in_feed": 22,
+   "new": 1,
    "status": "ok"
   },
   {
@@ -120,7 +120,7 @@
    "url": "https://onlinelibrary.wiley.com/feed/16136829/most-recent",
    "http": 200,
    "items_in_feed": 405,
-   "new": 79,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -128,7 +128,7 @@
    "url": "https://www.nature.com/nature.rss",
    "http": 200,
    "items_in_feed": 75,
-   "new": 4,
+   "new": 53,
    "status": "ok"
   },
   {
@@ -136,7 +136,7 @@
    "url": "https://www.nature.com/ncomms.rss",
    "http": 200,
    "items_in_feed": 8,
-   "new": 2,
+   "new": 6,
    "status": "ok"
   },
   {
@@ -144,7 +144,7 @@
    "url": "https://www.nature.com/nmat.rss",
    "http": 200,
    "items_in_feed": 8,
-   "new": 3,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -152,7 +152,7 @@
    "url": "https://www.nature.com/subjects/gels-and-hydrogels.rss",
    "http": 200,
    "items_in_feed": 30,
-   "new": 0,
+   "new": 1,
    "status": "ok"
   },
   {
@@ -167,8 +167,8 @@
    "feed": "Science Advances",
    "url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
    "http": 200,
-   "items_in_feed": 76,
-   "new": 0,
+   "items_in_feed": 47,
+   "new": 47,
    "status": "ok"
   },
   {
@@ -191,8 +191,8 @@
    "feed": "Progress in Materials Science",
    "url": "https://rss.sciencedirect.com/publication/science/00796425",
    "http": 200,
-   "items_in_feed": 42,
-   "new": 0,
+   "items_in_feed": 43,
+   "new": 1,
    "status": "ok"
   },
   {
@@ -207,8 +207,8 @@
    "feed": "Chemical Reviews",
    "url": "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=chreay",
    "http": 403,
-   "items_in_feed": 1,
-   "new": 0,
+   "items_in_feed": 2,
+   "new": 1,
    "status": "crossref-fallback",
    "note": "HTTP 403 → Crossref by ISSN"
   },
@@ -231,9 +231,9 @@
  ],
  "abstract_sources": {
   "rss": 0,
-  "crossref": 95,
+  "crossref": 61,
   "openalex": 0,
-  "rss-short": 16,
-  "none": 0
+  "rss-short": 48,
+  "none": 1
  }
 }
