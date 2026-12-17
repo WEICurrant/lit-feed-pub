@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "generated_at": "2026-12-17T01:21:10-06:00",
+ "generated_at": "2026-12-17T15:11:30-06:00",
  "bootstrap": false,
  "feeds": [
   {
@@ -8,7 +8,7 @@
    "url": "https://pubs.acs.org/rss/aamick/asap.xml",
    "http": 200,
    "items_in_feed": 41,
-   "new": 29,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -16,7 +16,7 @@
    "url": "https://pubs.acs.org/rss/mamobx/asap.xml",
    "http": 200,
    "items_in_feed": 4,
-   "new": 3,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -24,7 +24,7 @@
    "url": "https://pubs.acs.org/rss/amlccd/asap.xml",
    "http": 200,
    "items_in_feed": 2,
-   "new": 1,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -32,7 +32,7 @@
    "url": "https://advanced.onlinelibrary.wiley.com/feed/15214095/most-recent",
    "http": 200,
    "items_in_feed": 302,
-   "new": 0,
+   "new": 20,
    "status": "ok"
   },
   {
@@ -40,7 +40,7 @@
    "url": "https://advanced.onlinelibrary.wiley.com/feed/16163028/most-recent",
    "http": 200,
    "items_in_feed": 300,
-   "new": 0,
+   "new": 34,
    "status": "ok"
   },
   {
@@ -48,15 +48,15 @@
    "url": "https://rss.sciencedirect.com/publication/science/25902385",
    "http": 200,
    "items_in_feed": 71,
-   "new": 0,
+   "new": 1,
    "status": "ok"
   },
   {
    "feed": "Materials Today",
    "url": "https://rss.sciencedirect.com/publication/science/13697021",
    "http": 200,
-   "items_in_feed": 43,
-   "new": 0,
+   "items_in_feed": 45,
+   "new": 2,
    "status": "ok"
   },
   {
@@ -72,7 +72,7 @@
    "url": "http://feeds.rsc.org/rss/mh",
    "http": 200,
    "items_in_feed": 5,
-   "new": 3,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -80,7 +80,7 @@
    "url": "https://pubs.acs.org/rss/jacsat/asap.xml",
    "http": 200,
    "items_in_feed": 23,
-   "new": 22,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -88,22 +88,22 @@
    "url": "https://onlinelibrary.wiley.com/feed/15213773/most-recent",
    "http": 200,
    "items_in_feed": 169,
-   "new": 0,
+   "new": 18,
    "status": "ok"
   },
   {
    "feed": "PNAS-Chemistry",
    "url": "https://www.pnas.org/action/showFeed?type=searchTopic&taxonomyCode=topic&tagCode=chem",
    "http": 200,
-   "items_in_feed": 22,
-   "new": 0,
+   "items_in_feed": 20,
+   "new": 1,
    "status": "ok"
   },
   {
    "feed": "PNAS-Applied Physical Science",
    "url": "https://www.pnas.org/action/showFeed?type=searchTopic&taxonomyCode=topic&tagCode=app-phys",
    "http": 200,
-   "items_in_feed": 23,
+   "items_in_feed": 20,
    "new": 0,
    "status": "ok"
   },
@@ -112,7 +112,7 @@
    "url": "https://www.pnas.org/action/showFeed?type=searchTopic&taxonomyCode=topic&tagCode=eng",
    "http": 200,
    "items_in_feed": 20,
-   "new": 0,
+   "new": 1,
    "status": "ok"
   },
   {
@@ -120,7 +120,7 @@
    "url": "https://onlinelibrary.wiley.com/feed/16136829/most-recent",
    "http": 200,
    "items_in_feed": 405,
-   "new": 0,
+   "new": 10,
    "status": "ok"
   },
   {
@@ -128,7 +128,7 @@
    "url": "https://www.nature.com/nature.rss",
    "http": 200,
    "items_in_feed": 75,
-   "new": 2,
+   "new": 10,
    "status": "ok"
   },
   {
@@ -136,7 +136,7 @@
    "url": "https://www.nature.com/ncomms.rss",
    "http": 200,
    "items_in_feed": 8,
-   "new": 3,
+   "new": 7,
    "status": "ok"
   },
   {
@@ -144,7 +144,7 @@
    "url": "https://www.nature.com/nmat.rss",
    "http": 200,
    "items_in_feed": 8,
-   "new": 0,
+   "new": 2,
    "status": "ok"
   },
   {
@@ -167,16 +167,16 @@
    "feed": "Science Advances",
    "url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
    "http": 200,
-   "items_in_feed": 47,
-   "new": 0,
+   "items_in_feed": 48,
+   "new": 1,
    "status": "ok"
   },
   {
    "feed": "Science-First Release, Latest online",
    "url": "https://www.science.org/action/showFeed?type=axatoc&feed=rss&jc=science",
    "http": 200,
-   "items_in_feed": 21,
-   "new": 0,
+   "items_in_feed": 26,
+   "new": 5,
    "status": "ok"
   },
   {
@@ -184,7 +184,7 @@
    "url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
    "http": 200,
    "items_in_feed": 42,
-   "new": 0,
+   "new": 42,
    "status": "ok"
   },
   {
@@ -217,7 +217,7 @@
    "url": "http://feeds.rsc.org/rss/cs",
    "http": 200,
    "items_in_feed": 5,
-   "new": 3,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -230,10 +230,10 @@
   }
  ],
  "abstract_sources": {
-  "rss": 59,
-  "crossref": 1,
-  "openalex": 0,
-  "rss-short": 6,
+  "rss": 0,
+  "crossref": 108,
+  "openalex": 1,
+  "rss-short": 45,
   "none": 0
  }
 }
