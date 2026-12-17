@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "generated_at": "2026-12-16T17:26:13-06:00",
+ "generated_at": "2026-12-16T19:48:11-06:00",
  "bootstrap": false,
  "feeds": [
   {
@@ -96,7 +96,7 @@
    "url": "https://www.pnas.org/action/showFeed?type=searchTopic&taxonomyCode=topic&tagCode=chem",
    "http": 200,
    "items_in_feed": 22,
-   "new": 1,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -128,7 +128,7 @@
    "url": "https://www.nature.com/nature.rss",
    "http": 200,
    "items_in_feed": 75,
-   "new": 53,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -136,7 +136,7 @@
    "url": "https://www.nature.com/ncomms.rss",
    "http": 200,
    "items_in_feed": 8,
-   "new": 6,
+   "new": 1,
    "status": "ok"
   },
   {
@@ -152,7 +152,7 @@
    "url": "https://www.nature.com/subjects/gels-and-hydrogels.rss",
    "http": 200,
    "items_in_feed": 30,
-   "new": 1,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -168,7 +168,7 @@
    "url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
    "http": 200,
    "items_in_feed": 47,
-   "new": 47,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -192,7 +192,7 @@
    "url": "https://rss.sciencedirect.com/publication/science/00796425",
    "http": 200,
    "items_in_feed": 43,
-   "new": 1,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -208,7 +208,7 @@
    "url": "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=chreay",
    "http": 403,
    "items_in_feed": 2,
-   "new": 1,
+   "new": 0,
    "status": "crossref-fallback",
    "note": "HTTP 403 → Crossref by ISSN"
   },
@@ -231,9 +231,9 @@
  ],
  "abstract_sources": {
   "rss": 0,
-  "crossref": 61,
+  "crossref": 1,
   "openalex": 0,
-  "rss-short": 48,
-  "none": 1
+  "rss-short": 0,
+  "none": 0
  }
 }
