@@ -1,22 +1,22 @@
 {
- "date": "2026-12-17",
- "generated_at": "2026-12-17T18:42:42-06:00",
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18T00:39:53-06:00",
  "bootstrap": false,
  "feeds": [
   {
    "feed": "ACS Applied Materials & Interfaces",
    "url": "https://pubs.acs.org/rss/aamick/asap.xml",
    "http": 200,
-   "items_in_feed": 41,
-   "new": 0,
+   "items_in_feed": 27,
+   "new": 20,
    "status": "ok"
   },
   {
    "feed": "Macromolecules",
    "url": "https://pubs.acs.org/rss/mamobx/asap.xml",
    "http": 200,
-   "items_in_feed": 4,
-   "new": 0,
+   "items_in_feed": 7,
+   "new": 6,
    "status": "ok"
   },
   {
@@ -24,7 +24,7 @@
    "url": "https://pubs.acs.org/rss/amlccd/asap.xml",
    "http": 200,
    "items_in_feed": 2,
-   "new": 0,
+   "new": 1,
    "status": "ok"
   },
   {
@@ -79,8 +79,8 @@
    "feed": "JACS",
    "url": "https://pubs.acs.org/rss/jacsat/asap.xml",
    "http": 200,
-   "items_in_feed": 23,
-   "new": 0,
+   "items_in_feed": 15,
+   "new": 14,
    "status": "ok"
   },
   {
@@ -136,7 +136,7 @@
    "url": "https://www.nature.com/ncomms.rss",
    "http": 200,
    "items_in_feed": 8,
-   "new": 7,
+   "new": 5,
    "status": "ok"
   },
   {
@@ -208,7 +208,7 @@
    "url": "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=chreay",
    "http": 403,
    "items_in_feed": 3,
-   "new": 1,
+   "new": 0,
    "status": "crossref-fallback",
    "note": "HTTP 403 → Crossref by ISSN"
   },
@@ -216,8 +216,8 @@
    "feed": "Chemical Society Reviews",
    "url": "http://feeds.rsc.org/rss/cs",
    "http": 200,
-   "items_in_feed": 5,
-   "new": 0,
+   "items_in_feed": 6,
+   "new": 3,
    "status": "ok"
   },
   {
@@ -230,10 +230,10 @@
   }
  ],
  "abstract_sources": {
-  "rss": 0,
-  "crossref": 4,
+  "rss": 42,
+  "crossref": 1,
   "openalex": 0,
-  "rss-short": 4,
+  "rss-short": 6,
   "none": 0
  }
 }
