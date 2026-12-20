@@ -1,6 +1,6 @@
 {
- "date": "2026-12-19",
- "generated_at": "2026-12-19T17:54:40-06:00",
+ "date": "2026-12-20",
+ "generated_at": "2026-12-20T00:26:29-06:00",
  "bootstrap": false,
  "feeds": [
   {
@@ -79,8 +79,8 @@
    "feed": "JACS",
    "url": "https://pubs.acs.org/rss/jacsat/asap.xml",
    "http": 200,
-   "items_in_feed": 12,
-   "new": 0,
+   "items_in_feed": 6,
+   "new": 5,
    "status": "ok"
   },
   {
@@ -136,7 +136,7 @@
    "url": "https://www.nature.com/ncomms.rss",
    "http": 200,
    "items_in_feed": 8,
-   "new": 1,
+   "new": 4,
    "status": "ok"
   },
   {
@@ -230,10 +230,10 @@
   }
  ],
  "abstract_sources": {
-  "rss": 0,
+  "rss": 5,
   "crossref": 0,
   "openalex": 0,
-  "rss-short": 1,
+  "rss-short": 4,
   "none": 0
  }
 }
