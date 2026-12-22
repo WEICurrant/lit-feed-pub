@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "generated_at": "2026-12-21T17:34:13-06:00",
+ "generated_at": "2026-12-21T20:43:14-06:00",
  "bootstrap": false,
  "feeds": [
   {
@@ -128,7 +128,7 @@
    "url": "https://www.nature.com/nature.rss",
    "http": 200,
    "items_in_feed": 75,
-   "new": 1,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -136,7 +136,7 @@
    "url": "https://www.nature.com/ncomms.rss",
    "http": 200,
    "items_in_feed": 8,
-   "new": 0,
+   "new": 2,
    "status": "ok"
   },
   {
@@ -208,7 +208,7 @@
    "url": "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=chreay",
    "http": 403,
    "items_in_feed": 3,
-   "new": 2,
+   "new": 0,
    "status": "crossref-fallback",
    "note": "HTTP 403 → Crossref by ISSN"
   },
@@ -232,9 +232,9 @@
  ],
  "abstract_sources": {
   "rss": 0,
-  "crossref": 2,
+  "crossref": 0,
   "openalex": 0,
-  "rss-short": 1,
+  "rss-short": 2,
   "none": 0
  }
 }
