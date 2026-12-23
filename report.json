@@ -1,14 +1,14 @@
 {
- "date": "2026-12-22",
- "generated_at": "2026-12-22T19:27:50-06:00",
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T01:18:09-06:00",
  "bootstrap": false,
  "feeds": [
   {
    "feed": "ACS Applied Materials & Interfaces",
    "url": "https://pubs.acs.org/rss/aamick/asap.xml",
    "http": 200,
-   "items_in_feed": 41,
-   "new": 0,
+   "items_in_feed": 27,
+   "new": 22,
    "status": "ok"
   },
   {
@@ -16,15 +16,15 @@
    "url": "https://pubs.acs.org/rss/mamobx/asap.xml",
    "http": 200,
    "items_in_feed": 7,
-   "new": 0,
+   "new": 5,
    "status": "ok"
   },
   {
    "feed": "Macro Letters",
    "url": "https://pubs.acs.org/rss/amlccd/asap.xml",
    "http": 200,
-   "items_in_feed": 2,
-   "new": 0,
+   "items_in_feed": 4,
+   "new": 3,
    "status": "ok"
   },
   {
@@ -71,16 +71,16 @@
    "feed": "Materials Horizons",
    "url": "http://feeds.rsc.org/rss/mh",
    "http": 200,
-   "items_in_feed": 5,
-   "new": 0,
+   "items_in_feed": 3,
+   "new": 2,
    "status": "ok"
   },
   {
    "feed": "JACS",
    "url": "https://pubs.acs.org/rss/jacsat/asap.xml",
    "http": 200,
-   "items_in_feed": 22,
-   "new": 0,
+   "items_in_feed": 25,
+   "new": 24,
    "status": "ok"
   },
   {
@@ -136,7 +136,7 @@
    "url": "https://www.nature.com/ncomms.rss",
    "http": 200,
    "items_in_feed": 8,
-   "new": 1,
+   "new": 7,
    "status": "ok"
   },
   {
@@ -208,7 +208,7 @@
    "url": "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=chreay",
    "http": 403,
    "items_in_feed": 3,
-   "new": 1,
+   "new": 0,
    "status": "crossref-fallback",
    "note": "HTTP 403 → Crossref by ISSN"
   },
@@ -216,8 +216,8 @@
    "feed": "Chemical Society Reviews",
    "url": "http://feeds.rsc.org/rss/cs",
    "http": 200,
-   "items_in_feed": 2,
-   "new": 0,
+   "items_in_feed": 5,
+   "new": 4,
    "status": "ok"
   },
   {
@@ -230,10 +230,10 @@
   }
  ],
  "abstract_sources": {
-  "rss": 0,
-  "crossref": 1,
+  "rss": 60,
+  "crossref": 0,
   "openalex": 0,
-  "rss-short": 1,
+  "rss-short": 7,
   "none": 0
  }
 }
