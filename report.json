@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "generated_at": "2026-12-25T15:57:04-06:00",
+ "generated_at": "2026-12-25T19:16:12-06:00",
  "bootstrap": false,
  "feeds": [
   {
@@ -32,7 +32,7 @@
    "url": "https://advanced.onlinelibrary.wiley.com/feed/15214095/most-recent",
    "http": 200,
    "items_in_feed": 388,
-   "new": 17,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -40,7 +40,7 @@
    "url": "https://advanced.onlinelibrary.wiley.com/feed/16163028/most-recent",
    "http": 200,
    "items_in_feed": 459,
-   "new": 46,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -48,7 +48,7 @@
    "url": "https://rss.sciencedirect.com/publication/science/25902385",
    "http": 200,
    "items_in_feed": 71,
-   "new": 1,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -56,7 +56,7 @@
    "url": "https://rss.sciencedirect.com/publication/science/13697021",
    "http": 200,
    "items_in_feed": 49,
-   "new": 1,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -88,7 +88,7 @@
    "url": "https://onlinelibrary.wiley.com/feed/15213773/most-recent",
    "http": 200,
    "items_in_feed": 146,
-   "new": 19,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -120,7 +120,7 @@
    "url": "https://onlinelibrary.wiley.com/feed/16136829/most-recent",
    "http": 200,
    "items_in_feed": 557,
-   "new": 28,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -197,7 +197,7 @@
    "url": "https://rss.sciencedirect.com/publication/science/00796425",
    "http": 200,
    "items_in_feed": 50,
-   "new": 2,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -236,9 +236,9 @@
  ],
  "abstract_sources": {
   "rss": 0,
-  "crossref": 104,
-  "openalex": 5,
-  "rss-short": 5,
+  "crossref": 0,
+  "openalex": 0,
+  "rss-short": 0,
   "none": 0
  }
 }
