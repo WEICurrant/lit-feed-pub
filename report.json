@@ -1,14 +1,14 @@
 {
- "date": "2026-12-25",
- "generated_at": "2026-12-25T19:16:12-06:00",
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26T01:19:29-06:00",
  "bootstrap": false,
  "feeds": [
   {
    "feed": "ACS Applied Materials & Interfaces",
    "url": "https://pubs.acs.org/rss/aamick/asap.xml",
    "http": 200,
-   "items_in_feed": 25,
-   "new": 0,
+   "items_in_feed": 12,
+   "new": 9,
    "status": "ok"
   },
   {
@@ -79,8 +79,8 @@
    "feed": "JACS",
    "url": "https://pubs.acs.org/rss/jacsat/asap.xml",
    "http": 200,
-   "items_in_feed": 11,
-   "new": 0,
+   "items_in_feed": 7,
+   "new": 6,
    "status": "ok"
   },
   {
@@ -127,7 +127,7 @@
    "feed": "Nature",
    "url": "https://www.nature.com/nature.rss",
    "http": 503,
-   "items_in_feed": 21,
+   "items_in_feed": 6,
    "new": 0,
    "status": "crossref-fallback",
    "note": "HTTP 503 → Crossref by ISSN"
@@ -136,7 +136,7 @@
    "feed": "Nature Communication",
    "url": "https://www.nature.com/ncomms.rss",
    "http": 503,
-   "items_in_feed": 117,
+   "items_in_feed": 51,
    "new": 0,
    "status": "crossref-fallback",
    "note": "HTTP 503 → Crossref by ISSN"
@@ -145,7 +145,7 @@
    "feed": "Nature Materials",
    "url": "https://www.nature.com/nmat.rss",
    "http": 503,
-   "items_in_feed": 3,
+   "items_in_feed": 0,
    "new": 0,
    "status": "crossref-fallback",
    "note": "HTTP 503 → Crossref by ISSN"
@@ -212,7 +212,7 @@
    "feed": "Chemical Reviews",
    "url": "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=chreay",
    "http": 403,
-   "items_in_feed": 7,
+   "items_in_feed": 5,
    "new": 0,
    "status": "crossref-fallback",
    "note": "HTTP 403 → Crossref by ISSN"
@@ -235,7 +235,7 @@
   }
  ],
  "abstract_sources": {
-  "rss": 0,
+  "rss": 15,
   "crossref": 0,
   "openalex": 0,
   "rss-short": 0,
