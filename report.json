@@ -1,6 +1,6 @@
 {
- "date": "2026-12-26",
- "generated_at": "2026-12-26T18:54:03-06:00",
+ "date": "2026-12-27",
+ "generated_at": "2026-12-27T01:18:57-06:00",
  "bootstrap": false,
  "feeds": [
   {
@@ -15,8 +15,8 @@
    "feed": "Macromolecules",
    "url": "https://pubs.acs.org/rss/mamobx/asap.xml",
    "http": 200,
-   "items_in_feed": 8,
-   "new": 0,
+   "items_in_feed": 4,
+   "new": 1,
    "status": "ok"
   },
   {
@@ -24,7 +24,7 @@
    "url": "https://pubs.acs.org/rss/amlccd/asap.xml",
    "http": 200,
    "items_in_feed": 2,
-   "new": 0,
+   "new": 1,
    "status": "ok"
   },
   {
@@ -79,8 +79,8 @@
    "feed": "JACS",
    "url": "https://pubs.acs.org/rss/jacsat/asap.xml",
    "http": 200,
-   "items_in_feed": 7,
-   "new": 0,
+   "items_in_feed": 15,
+   "new": 14,
    "status": "ok"
   },
   {
@@ -127,7 +127,7 @@
    "feed": "Nature",
    "url": "https://www.nature.com/nature.rss",
    "http": 503,
-   "items_in_feed": 6,
+   "items_in_feed": 0,
    "new": 0,
    "status": "crossref-fallback",
    "note": "HTTP 503 → Crossref by ISSN"
@@ -136,7 +136,7 @@
    "feed": "Nature Communication",
    "url": "https://www.nature.com/ncomms.rss",
    "http": 503,
-   "items_in_feed": 51,
+   "items_in_feed": 3,
    "new": 0,
    "status": "crossref-fallback",
    "note": "HTTP 503 → Crossref by ISSN"
@@ -212,7 +212,7 @@
    "feed": "Chemical Reviews",
    "url": "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=chreay",
    "http": 403,
-   "items_in_feed": 5,
+   "items_in_feed": 4,
    "new": 0,
    "status": "crossref-fallback",
    "note": "HTTP 403 → Crossref by ISSN"
@@ -235,7 +235,7 @@
   }
  ],
  "abstract_sources": {
-  "rss": 0,
+  "rss": 16,
   "crossref": 0,
   "openalex": 0,
   "rss-short": 0,
