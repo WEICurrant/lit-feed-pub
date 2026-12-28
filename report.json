@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "generated_at": "2026-12-27T15:26:39-06:00",
+ "generated_at": "2026-12-27T19:16:33-06:00",
  "bootstrap": false,
  "feeds": [
   {
@@ -32,7 +32,7 @@
    "url": "https://advanced.onlinelibrary.wiley.com/feed/15214095/most-recent",
    "http": 200,
    "items_in_feed": 388,
-   "new": 2,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -88,7 +88,7 @@
    "url": "https://onlinelibrary.wiley.com/feed/15213773/most-recent",
    "http": 200,
    "items_in_feed": 146,
-   "new": 29,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -120,7 +120,7 @@
    "url": "https://onlinelibrary.wiley.com/feed/16136829/most-recent",
    "http": 200,
    "items_in_feed": 557,
-   "new": 15,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -236,7 +236,7 @@
  ],
  "abstract_sources": {
   "rss": 0,
-  "crossref": 46,
+  "crossref": 0,
   "openalex": 0,
   "rss-short": 0,
   "none": 0
