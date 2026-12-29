@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "generated_at": "2026-12-29T02:23:04-06:00",
+ "generated_at": "2026-12-29T11:57:27-06:00",
  "bootstrap": false,
  "feeds": [
   {
@@ -8,7 +8,7 @@
    "url": "https://pubs.acs.org/rss/aamick/asap.xml",
    "http": 200,
    "items_in_feed": 24,
-   "new": 23,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -24,7 +24,7 @@
    "url": "https://pubs.acs.org/rss/amlccd/asap.xml",
    "http": 200,
    "items_in_feed": 5,
-   "new": 4,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -32,15 +32,15 @@
    "url": "https://advanced.onlinelibrary.wiley.com/feed/15214095/most-recent",
    "http": 200,
    "items_in_feed": 388,
-   "new": 0,
+   "new": 1,
    "status": "ok"
   },
   {
    "feed": "Advanced Functional materials",
    "url": "https://advanced.onlinelibrary.wiley.com/feed/16163028/most-recent",
    "http": 200,
-   "items_in_feed": 538,
-   "new": 0,
+   "items_in_feed": 618,
+   "new": 67,
    "status": "ok"
   },
   {
@@ -48,7 +48,7 @@
    "url": "https://rss.sciencedirect.com/publication/science/25902385",
    "http": 200,
    "items_in_feed": 71,
-   "new": 0,
+   "new": 1,
    "status": "ok"
   },
   {
@@ -80,7 +80,7 @@
    "url": "https://pubs.acs.org/rss/jacsat/asap.xml",
    "http": 200,
    "items_in_feed": 25,
-   "new": 23,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -88,7 +88,7 @@
    "url": "https://onlinelibrary.wiley.com/feed/15213773/most-recent",
    "http": 200,
    "items_in_feed": 146,
-   "new": 0,
+   "new": 15,
    "status": "ok"
   },
   {
@@ -104,7 +104,7 @@
    "url": "https://www.pnas.org/action/showFeed?type=searchTopic&taxonomyCode=topic&tagCode=app-phys",
    "http": 200,
    "items_in_feed": 20,
-   "new": 0,
+   "new": 1,
    "status": "ok"
   },
   {
@@ -112,7 +112,7 @@
    "url": "https://www.pnas.org/action/showFeed?type=searchTopic&taxonomyCode=topic&tagCode=eng",
    "http": 200,
    "items_in_feed": 20,
-   "new": 3,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -120,53 +120,52 @@
    "url": "https://onlinelibrary.wiley.com/feed/16136829/most-recent",
    "http": 200,
    "items_in_feed": 557,
-   "new": 0,
+   "new": 10,
    "status": "ok"
   },
   {
    "feed": "Nature",
    "url": "https://www.nature.com/nature.rss",
-   "http": 503,
-   "items_in_feed": 0,
+   "http": 200,
+   "items_in_feed": 75,
    "new": 0,
-   "status": "crossref-fallback",
-   "note": "HTTP 503 → Crossref by ISSN"
+   "status": "ok",
+   "note": "+ Crossref 22/22"
   },
   {
    "feed": "Nature Communication",
    "url": "https://www.nature.com/ncomms.rss",
-   "http": 503,
-   "items_in_feed": 0,
-   "new": 0,
-   "status": "crossref-fallback",
-   "note": "HTTP 503 → Crossref by ISSN"
+   "http": 200,
+   "items_in_feed": 8,
+   "new": 15,
+   "status": "ok",
+   "note": "+ Crossref 142/142"
   },
   {
    "feed": "Nature Materials",
    "url": "https://www.nature.com/nmat.rss",
-   "http": 503,
-   "items_in_feed": 0,
-   "new": 0,
-   "status": "crossref-fallback",
-   "note": "HTTP 503 → Crossref by ISSN"
+   "http": 200,
+   "items_in_feed": 8,
+   "new": 5,
+   "status": "ok",
+   "note": "+ Crossref 3/3"
   },
   {
    "feed": "Nature-Hydrogel",
    "url": "https://www.nature.com/subjects/gels-and-hydrogels.rss",
-   "http": 503,
-   "items_in_feed": 0,
+   "http": 200,
+   "items_in_feed": 30,
    "new": 0,
-   "status": "fetch-failed",
-   "note": "HTTP 503 (topic feed, no fallback)"
+   "status": "ok"
   },
   {
    "feed": "Nature Review Materials",
    "url": "https://www.nature.com/natrevmats.rss",
-   "http": 503,
-   "items_in_feed": 0,
+   "http": 200,
+   "items_in_feed": 8,
    "new": 0,
-   "status": "crossref-fallback",
-   "note": "HTTP 503 → Crossref by ISSN"
+   "status": "ok",
+   "note": "+ Crossref 0/0"
   },
   {
    "feed": "Science Advances",
@@ -196,8 +195,8 @@
    "feed": "Progress in Materials Science",
    "url": "https://rss.sciencedirect.com/publication/science/00796425",
    "http": 200,
-   "items_in_feed": 50,
-   "new": 0,
+   "items_in_feed": 52,
+   "new": 2,
    "status": "ok"
   },
   {
@@ -234,11 +233,49 @@
    "status": "ok"
   }
  ],
+ "catchup": {
+  "start": "2026-12-20",
+  "closed": false,
+  "journals": [
+   {
+    "feed": "Nature",
+    "crossref_total": 22,
+    "collected": 22,
+    "gap": 0,
+    "rss_ok_days": 1,
+    "closed": false
+   },
+   {
+    "feed": "Nature Communication",
+    "crossref_total": 142,
+    "collected": 142,
+    "gap": 0,
+    "rss_ok_days": 1,
+    "closed": false
+   },
+   {
+    "feed": "Nature Materials",
+    "crossref_total": 3,
+    "collected": 3,
+    "gap": 0,
+    "rss_ok_days": 1,
+    "closed": false
+   },
+   {
+    "feed": "Nature Review Materials",
+    "crossref_total": 0,
+    "collected": 0,
+    "gap": 0,
+    "rss_ok_days": 1,
+    "closed": false
+   }
+  ]
+ },
  "abstract_sources": {
-  "rss": 49,
-  "crossref": 2,
-  "openalex": 0,
-  "rss-short": 2,
+  "rss": 0,
+  "crossref": 83,
+  "openalex": 22,
+  "rss-short": 12,
   "none": 0
  }
 }
