@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "generated_at": "2026-12-29T11:57:27-06:00",
+ "generated_at": "2026-12-29T12:32:27-06:00",
  "bootstrap": false,
  "feeds": [
   {
@@ -32,7 +32,7 @@
    "url": "https://advanced.onlinelibrary.wiley.com/feed/15214095/most-recent",
    "http": 200,
    "items_in_feed": 388,
-   "new": 1,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -40,7 +40,7 @@
    "url": "https://advanced.onlinelibrary.wiley.com/feed/16163028/most-recent",
    "http": 200,
    "items_in_feed": 618,
-   "new": 67,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -48,7 +48,7 @@
    "url": "https://rss.sciencedirect.com/publication/science/25902385",
    "http": 200,
    "items_in_feed": 71,
-   "new": 1,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -72,8 +72,9 @@
    "url": "http://feeds.rsc.org/rss/mh",
    "http": 200,
    "items_in_feed": 3,
-   "new": 0,
-   "status": "ok"
+   "new": 6,
+   "status": "ok",
+   "note": "+ Crossref 8/8"
   },
   {
    "feed": "JACS",
@@ -88,7 +89,7 @@
    "url": "https://onlinelibrary.wiley.com/feed/15213773/most-recent",
    "http": 200,
    "items_in_feed": 146,
-   "new": 15,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -104,7 +105,7 @@
    "url": "https://www.pnas.org/action/showFeed?type=searchTopic&taxonomyCode=topic&tagCode=app-phys",
    "http": 200,
    "items_in_feed": 20,
-   "new": 1,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -120,7 +121,7 @@
    "url": "https://onlinelibrary.wiley.com/feed/16136829/most-recent",
    "http": 200,
    "items_in_feed": 557,
-   "new": 10,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -137,7 +138,7 @@
    "url": "https://www.nature.com/ncomms.rss",
    "http": 200,
    "items_in_feed": 8,
-   "new": 15,
+   "new": 0,
    "status": "ok",
    "note": "+ Crossref 142/142"
   },
@@ -146,7 +147,7 @@
    "url": "https://www.nature.com/nmat.rss",
    "http": 200,
    "items_in_feed": 8,
-   "new": 5,
+   "new": 0,
    "status": "ok",
    "note": "+ Crossref 3/3"
   },
@@ -196,7 +197,7 @@
    "url": "https://rss.sciencedirect.com/publication/science/00796425",
    "http": 200,
    "items_in_feed": 52,
-   "new": 2,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -246,14 +247,6 @@
     "closed": false
    },
    {
-    "feed": "Nature Communication",
-    "crossref_total": 142,
-    "collected": 142,
-    "gap": 0,
-    "rss_ok_days": 1,
-    "closed": false
-   },
-   {
     "feed": "Nature Materials",
     "crossref_total": 3,
     "collected": 3,
@@ -271,11 +264,33 @@
    }
   ]
  },
+ "dual": [
+  {
+   "feed": "Nature Communication",
+   "since": "2026-12-20",
+   "crossref_total": 142,
+   "collected": 142,
+   "gap": 0,
+   "complete": true,
+   "ok_last": "2026-12-29",
+   "gap_since": ""
+  },
+  {
+   "feed": "Materials Horizons",
+   "since": "2026-12-20",
+   "crossref_total": 8,
+   "collected": 8,
+   "gap": 0,
+   "complete": true,
+   "ok_last": "2026-12-29",
+   "gap_since": ""
+  }
+ ],
  "abstract_sources": {
   "rss": 0,
-  "crossref": 83,
-  "openalex": 22,
-  "rss-short": 12,
+  "crossref": 6,
+  "openalex": 0,
+  "rss-short": 0,
   "none": 0
  }
 }
