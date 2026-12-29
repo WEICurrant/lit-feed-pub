@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "generated_at": "2026-12-29T12:32:27-06:00",
+ "generated_at": "2026-12-29T16:42:45-06:00",
  "bootstrap": false,
  "feeds": [
   {
@@ -72,7 +72,7 @@
    "url": "http://feeds.rsc.org/rss/mh",
    "http": 200,
    "items_in_feed": 3,
-   "new": 6,
+   "new": 0,
    "status": "ok",
    "note": "+ Crossref 8/8"
   },
@@ -97,7 +97,7 @@
    "url": "https://www.pnas.org/action/showFeed?type=searchTopic&taxonomyCode=topic&tagCode=chem",
    "http": 200,
    "items_in_feed": 20,
-   "new": 0,
+   "new": 1,
    "status": "ok"
   },
   {
@@ -212,8 +212,8 @@
    "feed": "Chemical Reviews",
    "url": "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=chreay",
    "http": 403,
-   "items_in_feed": 1,
-   "new": 0,
+   "items_in_feed": 2,
+   "new": 1,
    "status": "crossref-fallback",
    "note": "HTTP 403 → Crossref by ISSN"
   },
@@ -288,7 +288,7 @@
  ],
  "abstract_sources": {
   "rss": 0,
-  "crossref": 6,
+  "crossref": 2,
   "openalex": 0,
   "rss-short": 0,
   "none": 0
