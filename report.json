@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "generated_at": "2026-12-29T16:42:45-06:00",
+ "generated_at": "2026-12-29T17:14:11-06:00",
  "bootstrap": false,
  "feeds": [
   {
@@ -97,7 +97,7 @@
    "url": "https://www.pnas.org/action/showFeed?type=searchTopic&taxonomyCode=topic&tagCode=chem",
    "http": 200,
    "items_in_feed": 20,
-   "new": 1,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -213,7 +213,7 @@
    "url": "https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=chreay",
    "http": 403,
    "items_in_feed": 2,
-   "new": 1,
+   "new": 0,
    "status": "crossref-fallback",
    "note": "HTTP 403 → Crossref by ISSN"
   },
@@ -288,7 +288,7 @@
  ],
  "abstract_sources": {
   "rss": 0,
-  "crossref": 2,
+  "crossref": 0,
   "openalex": 0,
   "rss-short": 0,
   "none": 0
