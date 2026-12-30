@@ -1,6 +1,6 @@
 {
- "date": "2026-12-29",
- "generated_at": "2026-12-29T23:06:00-06:00",
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30T01:58:02-06:00",
  "bootstrap": false,
  "feeds": [
   {
@@ -16,7 +16,7 @@
    "url": "https://pubs.acs.org/rss/mamobx/asap.xml",
    "http": 200,
    "items_in_feed": 11,
-   "new": 9,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -81,7 +81,7 @@
    "url": "https://pubs.acs.org/rss/jacsat/asap.xml",
    "http": 200,
    "items_in_feed": 15,
-   "new": 11,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -113,7 +113,7 @@
    "url": "https://www.pnas.org/action/showFeed?type=searchTopic&taxonomyCode=topic&tagCode=eng",
    "http": 200,
    "items_in_feed": 20,
-   "new": 3,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -243,7 +243,7 @@
     "crossref_total": 22,
     "collected": 22,
     "gap": 0,
-    "rss_ok_days": 1,
+    "rss_ok_days": 2,
     "closed": false
    },
    {
@@ -251,7 +251,7 @@
     "crossref_total": 3,
     "collected": 3,
     "gap": 0,
-    "rss_ok_days": 1,
+    "rss_ok_days": 2,
     "closed": false
    },
    {
@@ -259,7 +259,7 @@
     "crossref_total": 0,
     "collected": 0,
     "gap": 0,
-    "rss_ok_days": 1,
+    "rss_ok_days": 2,
     "closed": false
    }
   ]
@@ -272,7 +272,7 @@
    "collected": 142,
    "gap": 0,
    "complete": true,
-   "ok_last": "2026-12-29",
+   "ok_last": "2026-12-30",
    "gap_since": ""
   },
   {
@@ -282,15 +282,15 @@
    "collected": 8,
    "gap": 0,
    "complete": true,
-   "ok_last": "2026-12-29",
+   "ok_last": "2026-12-30",
    "gap_since": ""
   }
  ],
  "abstract_sources": {
-  "rss": 19,
-  "crossref": 3,
+  "rss": 0,
+  "crossref": 0,
   "openalex": 0,
-  "rss-short": 1,
+  "rss-short": 0,
   "none": 0
  }
 }
