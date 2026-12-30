@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "generated_at": "2026-12-29T19:54:13-06:00",
+ "generated_at": "2026-12-29T23:06:00-06:00",
  "bootstrap": false,
  "feeds": [
   {
@@ -15,8 +15,8 @@
    "feed": "Macromolecules",
    "url": "https://pubs.acs.org/rss/mamobx/asap.xml",
    "http": 200,
-   "items_in_feed": 4,
-   "new": 0,
+   "items_in_feed": 11,
+   "new": 9,
    "status": "ok"
   },
   {
@@ -80,8 +80,8 @@
    "feed": "JACS",
    "url": "https://pubs.acs.org/rss/jacsat/asap.xml",
    "http": 200,
-   "items_in_feed": 25,
-   "new": 0,
+   "items_in_feed": 15,
+   "new": 11,
    "status": "ok"
   },
   {
@@ -113,7 +113,7 @@
    "url": "https://www.pnas.org/action/showFeed?type=searchTopic&taxonomyCode=topic&tagCode=eng",
    "http": 200,
    "items_in_feed": 20,
-   "new": 0,
+   "new": 3,
    "status": "ok"
   },
   {
@@ -287,10 +287,10 @@
   }
  ],
  "abstract_sources": {
-  "rss": 0,
-  "crossref": 0,
+  "rss": 19,
+  "crossref": 3,
   "openalex": 0,
-  "rss-short": 0,
+  "rss-short": 1,
   "none": 0
  }
 }
