@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "generated_at": "2026-12-30T01:58:02-06:00",
+ "generated_at": "2026-12-30T17:46:51-06:00",
  "bootstrap": false,
  "feeds": [
   {
@@ -32,7 +32,7 @@
    "url": "https://advanced.onlinelibrary.wiley.com/feed/15214095/most-recent",
    "http": 200,
    "items_in_feed": 388,
-   "new": 0,
+   "new": 22,
    "status": "ok"
   },
   {
@@ -55,8 +55,8 @@
    "feed": "Materials Today",
    "url": "https://rss.sciencedirect.com/publication/science/13697021",
    "http": 200,
-   "items_in_feed": 49,
-   "new": 0,
+   "items_in_feed": 50,
+   "new": 1,
    "status": "ok"
   },
   {
@@ -72,9 +72,9 @@
    "url": "http://feeds.rsc.org/rss/mh",
    "http": 200,
    "items_in_feed": 3,
-   "new": 0,
+   "new": 1,
    "status": "ok",
-   "note": "+ Crossref 8/8"
+   "note": "+ Crossref 9/9"
   },
   {
    "feed": "JACS",
@@ -89,7 +89,7 @@
    "url": "https://onlinelibrary.wiley.com/feed/15213773/most-recent",
    "http": 200,
    "items_in_feed": 146,
-   "new": 0,
+   "new": 10,
    "status": "ok"
   },
   {
@@ -105,7 +105,7 @@
    "url": "https://www.pnas.org/action/showFeed?type=searchTopic&taxonomyCode=topic&tagCode=app-phys",
    "http": 200,
    "items_in_feed": 20,
-   "new": 0,
+   "new": 1,
    "status": "ok"
   },
   {
@@ -121,7 +121,7 @@
    "url": "https://onlinelibrary.wiley.com/feed/16136829/most-recent",
    "http": 200,
    "items_in_feed": 557,
-   "new": 0,
+   "new": 15,
    "status": "ok"
   },
   {
@@ -278,8 +278,8 @@
   {
    "feed": "Materials Horizons",
    "since": "2026-12-20",
-   "crossref_total": 8,
-   "collected": 8,
+   "crossref_total": 9,
+   "collected": 9,
    "gap": 0,
    "complete": true,
    "ok_last": "2026-12-30",
@@ -288,9 +288,9 @@
  ],
  "abstract_sources": {
   "rss": 0,
-  "crossref": 0,
-  "openalex": 0,
-  "rss-short": 0,
+  "crossref": 47,
+  "openalex": 1,
+  "rss-short": 2,
   "none": 0
  }
 }
