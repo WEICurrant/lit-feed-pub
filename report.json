@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "generated_at": "2027-01-01T02:26:52-06:00",
+ "generated_at": "2027-01-01T16:43:42-06:00",
  "bootstrap": false,
  "feeds": [
   {
@@ -32,15 +32,15 @@
    "url": "https://advanced.onlinelibrary.wiley.com/feed/15214095/most-recent",
    "http": 200,
    "items_in_feed": 388,
-   "new": 0,
+   "new": 9,
    "status": "ok"
   },
   {
    "feed": "Advanced Functional materials",
    "url": "https://advanced.onlinelibrary.wiley.com/feed/16163028/most-recent",
    "http": 200,
-   "items_in_feed": 618,
-   "new": 0,
+   "items_in_feed": 698,
+   "new": 46,
    "status": "ok"
   },
   {
@@ -81,7 +81,7 @@
    "url": "https://pubs.acs.org/rss/jacsat/asap.xml",
    "http": 200,
    "items_in_feed": 14,
-   "new": 13,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -89,7 +89,7 @@
    "url": "https://onlinelibrary.wiley.com/feed/15213773/most-recent",
    "http": 200,
    "items_in_feed": 146,
-   "new": 0,
+   "new": 29,
    "status": "ok"
   },
   {
@@ -121,7 +121,7 @@
    "url": "https://onlinelibrary.wiley.com/feed/16136829/most-recent",
    "http": 200,
    "items_in_feed": 557,
-   "new": 0,
+   "new": 57,
    "status": "ok"
   },
   {
@@ -138,7 +138,7 @@
    "url": "https://www.nature.com/ncomms.rss",
    "http": 200,
    "items_in_feed": 8,
-   "new": 0,
+   "new": 8,
    "status": "ok",
    "note": "+ Crossref 142/142"
   },
@@ -147,7 +147,7 @@
    "url": "https://www.nature.com/nmat.rss",
    "http": 200,
    "items_in_feed": 8,
-   "new": 0,
+   "new": 4,
    "status": "ok",
    "note": "+ Crossref 3/3"
   },
@@ -172,8 +172,8 @@
    "feed": "Science Advances",
    "url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
    "http": 200,
-   "items_in_feed": 90,
-   "new": 0,
+   "items_in_feed": 62,
+   "new": 62,
    "status": "ok"
   },
   {
@@ -287,10 +287,10 @@
   }
  ],
  "abstract_sources": {
-  "rss": 11,
-  "crossref": 0,
-  "openalex": 0,
-  "rss-short": 2,
+  "rss": 0,
+  "crossref": 193,
+  "openalex": 1,
+  "rss-short": 21,
   "none": 0
  }
 }
