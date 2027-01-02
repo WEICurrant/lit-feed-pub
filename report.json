@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "generated_at": "2027-01-01T16:43:42-06:00",
+ "generated_at": "2027-01-01T20:00:14-06:00",
  "bootstrap": false,
  "feeds": [
   {
@@ -32,7 +32,7 @@
    "url": "https://advanced.onlinelibrary.wiley.com/feed/15214095/most-recent",
    "http": 200,
    "items_in_feed": 388,
-   "new": 9,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -40,7 +40,7 @@
    "url": "https://advanced.onlinelibrary.wiley.com/feed/16163028/most-recent",
    "http": 200,
    "items_in_feed": 698,
-   "new": 46,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -89,7 +89,7 @@
    "url": "https://onlinelibrary.wiley.com/feed/15213773/most-recent",
    "http": 200,
    "items_in_feed": 146,
-   "new": 29,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -121,7 +121,7 @@
    "url": "https://onlinelibrary.wiley.com/feed/16136829/most-recent",
    "http": 200,
    "items_in_feed": 557,
-   "new": 57,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -138,7 +138,7 @@
    "url": "https://www.nature.com/ncomms.rss",
    "http": 200,
    "items_in_feed": 8,
-   "new": 8,
+   "new": 0,
    "status": "ok",
    "note": "+ Crossref 142/142"
   },
@@ -147,7 +147,7 @@
    "url": "https://www.nature.com/nmat.rss",
    "http": 200,
    "items_in_feed": 8,
-   "new": 4,
+   "new": 0,
    "status": "ok",
    "note": "+ Crossref 3/3"
   },
@@ -173,7 +173,7 @@
    "url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciadv",
    "http": 200,
    "items_in_feed": 62,
-   "new": 62,
+   "new": 0,
    "status": "ok"
   },
   {
@@ -288,9 +288,9 @@
  ],
  "abstract_sources": {
   "rss": 0,
-  "crossref": 193,
-  "openalex": 1,
-  "rss-short": 21,
+  "crossref": 0,
+  "openalex": 0,
+  "rss-short": 0,
   "none": 0
  }
 }
